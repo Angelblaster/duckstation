@@ -73,8 +73,15 @@ jobs:
           cat crossfile
           meson setup build --cross-file=crossfile -Dbuild_as_library=true
           ninja -C build
-          cp build/libuam.a "$DEVKITPRO/portlibs/switch/lib/"
-          cp source/uam.h "$DEVKITPRO/portlibs/switch/include/"
+          # meson produces a thin archive for non-installed static libraries; turn it into a regular one.
+          cd build
+          AR="$DEVKITPRO/devkitA64/bin/aarch64-none-elf-ar"
+          rm -f /tmp/libuam.a
+          "$AR" t libuam.a | xargs "$AR" qc /tmp/libuam.a
+          "$DEVKITPRO/devkitA64/bin/aarch64-none-elf-ranlib" /tmp/libuam.a
+          "$AR" t /tmp/libuam.a | wc -l
+          cp /tmp/libuam.a "$DEVKITPRO/portlibs/switch/lib/libuam.a"
+          cp ../source/uam.h "$DEVKITPRO/portlibs/switch/include/"
 
       - name: Configure
         run: |
