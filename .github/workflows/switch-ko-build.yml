@@ -118,7 +118,7 @@ jobs:
           cp data/resources/fonts/NotoSansKR-LICENSE.txt package/extras/
 
       - name: Upload
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: duckstation-switch-ko-${{ github.sha }}
           path: package/

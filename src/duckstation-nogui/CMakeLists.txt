@@ -24,7 +24,7 @@ if(NINTENDO_SWITCH)
   nx_generate_nacp (duckstation.nacp
     NAME    "duckstation"
     AUTHOR  "Stenzek, RSDuck (port)"
-    VERSION "pre-release 2 KO"
+    VERSION "pre-release2 KO"
   )
 
   # Create folder early otherwise the CMake script complains
