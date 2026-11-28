@@ -38,14 +38,24 @@ jobs:
       - name: Update devkitPro packages
         run: |
           PACMAN="$(command -v dkp-pacman || echo /opt/devkitpro/pacman/bin/pacman)"
-          "$PACMAN" -Syu --noconfirm
+          # pkg.devkitpro.org sometimes refuses CI runners (HTTP 403). The container already ships the
+          # packages we need, so a failed update is only a warning; the libnx version check below is what matters.
+          for attempt in 1 2 3; do
+            if "$PACMAN" -Syu --noconfirm; then break; fi
+            echo "::warning::devkitPro package update failed (attempt $attempt)"
+            sleep 30
+          done
           "$PACMAN" -S --needed --noconfirm switch-dev deko3d switch-cmake switch-pkg-config \
             switch-libwebp switch-zlib switch-libpng switch-libjpeg-turbo \
-            switch-freetype switch-harfbuzz switch-bzip2 switch-curl
-          echo "zstd packages:"; "$PACMAN" -Ss zstd || true
-          ZSTD_PKG="$("$PACMAN" -Ssq zstd | grep '^switch-' | head -n1 || true)"
-          if [ -n "$ZSTD_PKG" ]; then "$PACMAN" -S --needed --noconfirm "$ZSTD_PKG"; fi
+            switch-freetype switch-harfbuzz switch-bzip2 switch-curl \
+            || echo "::warning::could not install packages, using the ones preinstalled in the container"
+          ZSTD_PKG="$("$PACMAN" -Ssq zstd 2>/dev/null | grep '^switch-' | head -n1 || true)"
+          if [ -n "$ZSTD_PKG" ]; then "$PACMAN" -S --needed --noconfirm "$ZSTD_PKG" || true; fi
           "$PACMAN" -Q devkitA64 libnx deko3d switch-cmake switch-freetype switch-curl || true
+          # Firmware 21.0.0+ needs libnx >= 4.10.0 (TLS ABI change).
+          LIBNX_VERSION="$("$PACMAN" -Q libnx | awk '{print $2}' | cut -d- -f1)"
+          echo "libnx $LIBNX_VERSION"
+          dpkg --compare-versions "$LIBNX_VERSION" ge 4.10.0 || { echo "::error::libnx $LIBNX_VERSION is older than 4.10.0"; exit 1; }
 
       - name: Build zstd (if there is no portlib for it)
         run: |
