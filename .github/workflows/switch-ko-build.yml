@@ -26,7 +26,7 @@ jobs:
           git config --global --add safe.directory '*'
 
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           fetch-depth: 1
 
@@ -118,7 +118,7 @@ jobs:
           cp data/resources/fonts/NotoSansKR-LICENSE.txt package/extras/
 
       - name: Upload
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: duckstation-switch-ko-${{ github.sha }}
           path: package/
