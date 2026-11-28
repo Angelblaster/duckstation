@@ -40,9 +40,23 @@ jobs:
           PACMAN="$(command -v dkp-pacman || echo /opt/devkitpro/pacman/bin/pacman)"
           "$PACMAN" -Syu --noconfirm
           "$PACMAN" -S --needed --noconfirm switch-dev deko3d switch-cmake switch-pkg-config \
-            switch-zstd switch-libwebp switch-zlib switch-libpng switch-libjpeg-turbo \
+            switch-libwebp switch-zlib switch-libpng switch-libjpeg-turbo \
             switch-freetype switch-harfbuzz switch-bzip2 switch-curl
+          echo "zstd packages:"; "$PACMAN" -Ss zstd || true
+          ZSTD_PKG="$("$PACMAN" -Ssq zstd | grep '^switch-' | head -n1 || true)"
+          if [ -n "$ZSTD_PKG" ]; then "$PACMAN" -S --needed --noconfirm "$ZSTD_PKG"; fi
           "$PACMAN" -Q devkitA64 libnx deko3d switch-cmake switch-freetype switch-curl || true
+
+      - name: Build zstd (if there is no portlib for it)
+        run: |
+          if [ -f "$DEVKITPRO/portlibs/switch/include/zstd.h" ]; then echo "zstd already installed"; exit 0; fi
+          git clone --depth 1 --branch v1.5.6 https://github.com/facebook/zstd.git /tmp/zstd
+          "$DEVKITPRO/portlibs/switch/bin/aarch64-none-elf-cmake" -S /tmp/zstd/build/cmake -B /tmp/zstd/out -G Ninja \
+            -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX="$DEVKITPRO/portlibs/switch" \
+            -DZSTD_BUILD_SHARED=OFF -DZSTD_BUILD_STATIC=ON -DZSTD_BUILD_PROGRAMS=OFF -DZSTD_BUILD_TESTS=OFF \
+            -DZSTD_MULTITHREAD_SUPPORT=OFF -DZSTD_LEGACY_SUPPORT=OFF
+          ninja -C /tmp/zstd/out
+          ninja -C /tmp/zstd/out install
 
       - name: Build uam (RSDuck fork, runtime shader compiler library)
         run: |
