@@ -1,0 +1,183 @@
+# Supplement used once by `tsvtool.py bootstrap` to create data/resources/translations/ko.tsv.
+# Strings that are missing from duckstation-qt_ko.ts (new in the Switch port / April 2024 code) and fixes for
+# entries whose placeholders were broken. After bootstrapping, edit ko.tsv directly.
+FullscreenUI	%.2f Seconds	%.2f초	new
+FullscreenUI	%d Frames	%d프레임	new
+FullscreenUI	%d sectors	%d섹터	new
+FullscreenUI	About	정보	new
+FullscreenUI	Adjusts the emulation speed so the console's refresh rate matches the host when VSync is enabled.	수직 동기화가 활성화된 경우 콘솔의 재생률이 호스트와 일치하도록 에뮬레이션 속도를 조정합니다.	new
+FullscreenUI	Applies modern dithering techniques to further smooth out gradients when true color is enabled.	트루 컬러가 활성화된 경우 최신 디더링 기법을 적용하여 그라데이션을 더욱 부드럽게 만듭니다.	new
+FullscreenUI	Attempts to detect one pixel high/wide lines that rely on non-upscaled rasterization behavior, filling in gaps introduced by upscaling.	업스케일하지 않은 래스터화 동작에 의존하는 1픽셀 높이/너비의 선을 감지하여 업스케일링으로 생긴 틈을 메웁니다.	new
+FullscreenUI	Automatically loads and applies cheats on game start. Cheats can break games and saves.	게임을 시작할 때 치트를 자동으로 불러와 적용합니다. 치트는 게임과 저장 데이터를 손상시킬 수 있습니다.	new
+FullscreenUI	Back	뒤로	new
+FullscreenUI	Change Page	페이지 변경	new
+FullscreenUI	Change Selection	선택 변경	new
+FullscreenUI	Change View	보기 변경	new
+FullscreenUI	Changes settings for the application.	프로그램 설정을 변경합니다.	new
+FullscreenUI	Completely exits the application, returning you to your desktop.	프로그램을 완전히 종료합니다.	new
+FullscreenUI	Contributor List	기여자 목록	new
+FullscreenUI	Could not find any CD/DVD-ROM devices. Please ensure you have a drive connected and sufficient permissions to access it.	CD/DVD-ROM 장치를 찾을 수 없습니다. 드라이브가 연결되어 있고 액세스할 수 있는 권한이 있는지 확인하세요.	new
+FullscreenUI	Create New...	새로 만들기...	new
+FullscreenUI	Deinterlacing Mode	디인터레이싱 모드	new
+FullscreenUI	Desktop Mode	데스크톱 모드	new
+FullscreenUI	Determines the format that screenshots will be saved/compressed with.	스크린샷을 저장/압축할 형식을 결정합니다.	new
+FullscreenUI	Determines the size of screenshots created by DuckStation.	DuckStation에서 만드는 스크린샷의 크기를 결정합니다.	new
+FullscreenUI	Determines which algorithm is used to convert interlaced frames to progressive for display on your system.	인터레이스 프레임을 프로그레시브 방식으로 변환하여 표시할 때 사용할 알고리즘을 결정합니다.	new
+FullscreenUI	Enable Cheats	치트 활성화	new
+FullscreenUI	Ensures every frame generated is displayed for optimal pacing. Enable for variable refresh displays, such as GSync/FreeSync. Disable if you are having speed or sound issues.	생성된 모든 프레임이 최적의 페이싱으로 표시되도록 합니다. GSync/FreeSync 같은 가변 재생률 디스플레이에서는 활성화하고, 속도 또는 사운드 문제가 있으면 비활성화합니다.	new
+FullscreenUI	Enter Value	값 입력	new
+FullscreenUI	Exit DuckStation	DuckStation 종료	new
+FullscreenUI	Exits Big Picture mode, returning to the desktop interface.	빅픽처 모드를 종료하고 데스크톱 화면으로 돌아갑니다.	new
+FullscreenUI	Frame Time Buffer	프레임 시간 버퍼	new
+FullscreenUI	Graphics Settings	그래픽 설정	new
+FullscreenUI	In menu swap the face buttons used for confirmation and returning.	메뉴에서 확인과 뒤로 가기에 쓰는 버튼을 서로 바꿉니다.	new
+FullscreenUI	Internal Resolution	내부 해상도	new
+FullscreenUI	Latency Control	지연 시간 제어	new
+FullscreenUI	Launch Options	실행 옵션	new
+FullscreenUI	Launch a game from a file, disc, or starts the console without any disc inserted.	파일이나 디스크로 게임을 실행하거나, 디스크 없이 콘솔을 시작합니다.	new
+FullscreenUI	Line Detection	선 감지	new
+FullscreenUI	List Settings	목록 설정	new
+FullscreenUI	Load Global State	전역 상태 불러오기	new
+FullscreenUI	Navigate	이동	new
+FullscreenUI	Open Containing Directory	파일이 있는 디렉터리 열기	new
+FullscreenUI	Parent Directory	상위 디렉터리	new
+FullscreenUI	Reduce Input Latency	입력 지연 줄이기	new
+FullscreenUI	Reduces input latency by delaying the start of frame until closer to the presentation time.	프레임 시작을 화면 표시 시점에 가깝게 늦춰 입력 지연을 줄입니다.	new
+FullscreenUI	Resume Last Session	마지막 세션 재개	new
+FullscreenUI	Return To Game	게임으로 돌아가기	new
+FullscreenUI	Return to desktop mode, or exit the application.	데스크톱 모드로 돌아가거나 프로그램을 종료합니다.	new
+FullscreenUI	Return to the previous menu.	이전 메뉴로 돌아갑니다.	new
+FullscreenUI	Screenshot Format	스크린샷 형식	new
+FullscreenUI	Screenshot Quality	스크린샷 품질	new
+FullscreenUI	Screenshot Size	스크린샷 크기	new
+FullscreenUI	Select	선택	new
+FullscreenUI	Select Disc Drive	디스크 드라이브 선택	new
+FullscreenUI	Select Game	게임 선택	new
+FullscreenUI	Select State	상태 선택	new
+FullscreenUI	Selects the quality at which screenshots will be compressed.	스크린샷을 압축할 품질을 선택합니다.	new
+FullscreenUI	Show GPU Statistics	GPU 통계 표시	new
+FullscreenUI	Show Latency Statistics	지연 시간 통계 표시	new
+FullscreenUI	Shows information about input and audio latency in the top-right corner of the display.	디스플레이 오른쪽 상단에 입력 및 음향 지연 시간 정보를 표시합니다.	new
+FullscreenUI	Shows information about the emulated GPU in the top-right corner of the display.	디스플레이 오른쪽 상단에 에뮬레이트된 GPU 정보를 표시합니다.	new
+FullscreenUI	Specifies the amount of buffer time added, which reduces the additional sleep time introduced.	추가할 버퍼 시간을 지정하며, 그만큼 추가로 발생하는 대기 시간이 줄어듭니다.	new
+FullscreenUI	Start Disc	디스크 시작	new
+FullscreenUI	Start Game	게임 시작	new
+FullscreenUI	Start a game from a disc in your PC's DVD drive.	PC의 DVD 드라이브에 있는 디스크로 게임을 시작합니다.	new
+FullscreenUI	Swap confirm and back button	확인/뒤로 버튼 바꾸기	new
+FullscreenUI	Synchronizes presentation of the console's frames to the host. GSync/FreeSync users should enable Optimal Frame Pacing instead.	콘솔 프레임의 표시를 호스트와 동기화합니다. GSync/FreeSync 사용자는 대신 최적의 프레임 속도를 활성화하세요.	new
+FullscreenUI	Toggle Fullscreen	전체 화면 전환	new
+FullscreenUI	True Color Debanding	트루 컬러 디밴딩	new
+FullscreenUI	Vertical Sync (VSync)	수직 동기화(VSync)	new
+FullscreenUI	BIOS to use when emulating {} consoles.	{} 콘솔을 에뮬레이트할 때 사용할 바이오스입니다.	fix
+FullscreenUI	This game has no achievements.	이 게임에는 도전 과제가 없습니다.	fix
+Achievements	This game has no achievements.	이 게임에는 도전 과제가 없습니다.	fix
+Achievements	You have unlocked {0} of {1} achievements, and earned {2} of {3} points.	{1}개의 도전 과제 중 {0}개를 잠금 해제하고 {3}점 중 {2}점을 획득했습니다.	fix
+OSDMessage	Failed to load state from slot {0}:\n{1}	슬롯 {0}에서 상태를 불러오지 못했습니다 :\n{1}	new
+OSDMessage	Failed to save state to slot {0}:\n{1}	슬롯 {0}에 상태를 저장하지 못했습니다 :\n{1}	new
+OSDMessage	Failed to save undo load state:\n{}	불러오기 취소 상태를 저장하지 못했습니다 :\n{}	new
+OSDMessage	Memory card '{}' could not be read, formatting.	메모리 카드 '{}'을(를) 읽을 수 없어 포맷합니다.	new
+OSDMessage	Memory card {} from save state does match current card data. Simulating replugging.	상태 저장 파일의 메모리 카드 {}이(가) 현재 카드 데이터와 일치하지 않습니다. 카드를 다시 꽂은 것처럼 처리합니다.	new
+OSDMessage	Memory card {} present in save state but not in system. Creating temporary card.	메모리 카드 {}이(가) 상태 저장 파일에는 있지만 시스템에는 없습니다. 임시 카드를 만듭니다.	new
+OSDMessage	Memory card {} present in save state but not in system. Ignoring card.	메모리 카드 {}이(가) 상태 저장 파일에는 있지만 시스템에는 없습니다. 카드를 무시합니다.	new
+OSDMessage	Memory card {} present in system but not in save state. Removing card.	메모리 카드 {}이(가) 시스템에는 있지만 상태 저장 파일에는 없습니다. 카드를 제거합니다.	new
+OSDMessage	Memory card {} present in system but not in save state. Replugging card.	메모리 카드 {}이(가) 시스템에는 있지만 상태 저장 파일에는 없습니다. 카드를 다시 꽂습니다.	new
+OSDMessage	PGXP CPU mode is enabled, but it is not required for this game. This may cause rendering errors.	PGXP CPU 모드가 활성화되어 있지만 이 게임에는 필요하지 않습니다. 렌더링 오류가 발생할 수 있습니다.	new
+OSDMessage	PGXP projection precision preservation disabled by compatibility settings.	호환성 설정에 의해 PGXP 투영 정밀도 보존이 비활성화됩니다.	new
+OSDMessage	Switching to {} renderer...	{} 렌더러로 전환 중...	new
+OSDMessage	Save state contains controller type %s in port %u, but %s is used. Switching.	상태 저장 파일에 컨트롤러 유형 %s(포트 %u)이(가) 포함되어 있지만 %s이(가) 사용 중입니다. 전환합니다.	fix
+OSDMessage	Ignoring mismatched controller type %s in port %u.	일치하지 않는 컨트롤러 유형 %s(포트 %u)을(를) 무시합니다.	fix
+OSDMessage	Failed to initialize %s renderer, falling back to software renderer.	%s 렌더러를 초기화하지 못하여 소프트웨어 렌더러로 되돌아갔습니다.	fix
+OSDMessage	Failed to switch to subimage %u in '%s': %s.	하위 이미지 %u(으)로 전환하지 못했습니다('%s') : %s.	fix
+OSDMessage	Switched to sub-image %s (%u) in '%s'.	하위 이미지 %s(%u)(으)로 전환되었습니다('%s').	fix
+HostInterface	No BIOS image found for %s region	%s 지역 코드에 대한 바이오스 이미지를 찾지 못함	fix
+System	Compatibility settings are not enabled. Some games may not function correctly.	호환성 설정이 활성화되어 있지 않습니다. 일부 게임이 제대로 작동하지 않을 수 있습니다.	new
+System	Failed to boot system: {}	시스템을 부팅하지 못했습니다 : {}	new
+System	Failed to load state: {}	상태를 불러오지 못했습니다 : {}	new
+System	Failed to open CD image '{}' used by save state:\n	상태 저장 파일에서 사용하는 CD 이미지 '{}'을(를) 열지 못했습니다 :\n	new
+System	Failed to save resume state: {}	재개 상태를 저장하지 못했습니다 : {}	new
+System	Failed to save state: {}	상태를 저장하지 못했습니다 : {}	new
+System	Failed to switch to subimage {} in CD image '{}' used by save state:\n	상태 저장 파일에서 사용하는 CD 이미지 '{1}'의 하위 이미지 {0}(으)로 전환하지 못했습니다 :\n	new
+System	Save state is incompatible: maximum version is {0} but state is version {1}.	상태 저장 파일이 호환되지 않습니다 : 최대 버전은 {0}이지만 파일 버전은 {1}입니다.	new
+System	Save state is incompatible: minimum version is {0} but state is version {1}.	상태 저장 파일이 호환되지 않습니다 : 최소 버전은 {0}이지만 파일 버전은 {1}입니다.	new
+NoGUIHost	Input device {0} ({1}) connected.	입력 장치 {0}({1})이(가) 연결되었습니다.	new
+NoGUIHost	Input device {} disconnected.	입력 장치 {}의 연결이 해제되었습니다.	new
+NoGUIHost	Failed to open host display.	호스트 디스플레이를 열지 못했습니다.	new
+NoGUIHost	Failed to create render window.	렌더링 창을 만들지 못했습니다.	new
+NoGUIHost	File '{}' does not exist.	'{}' 파일이 없습니다.	new
+NoGUIHost	The specified save state does not exist.	지정한 상태 저장 파일이 없습니다.	new
+Settings	Automatic	자동	new
+Settings	Internal Resolution	내부 해상도	new
+Settings	Internal Resolution (Aspect Uncorrected)	내부 해상도(종횡비 미보정)	new
+Settings	Screen Resolution	화면 해상도	new
+Settings	Disallowed	허용 안 함	fix
+GPU	Failed to save screenshot to '{}'.	스크린샷을 '{}'에 저장하지 못했습니다.	new
+GPU	Saving screenshot to '{}'.	스크린샷을 '{}'에 저장하는 중입니다.	new
+GS	Saved screenshot to '{}'.	스크린샷을 '{}'에 저장했습니다.	new
+GPULineDetectMode	Disabled	비활성화	new
+GPULineDetectMode	Quads	사각형	new
+GPULineDetectMode	Triangles (Basic)	삼각형(기본)	new
+GPULineDetectMode	Triangles (Aggressive)	삼각형(적극적)	new
+GPURenderer	Hardware (deko3D)	하드웨어(deko3D)	new
+DisplayDeinterlacingMode	Disabled (Flickering)	비활성화(깜빡임)	new
+DisplayDeinterlacingMode	Weave (Combing)	위브(빗살 무늬)	new
+DisplayDeinterlacingMode	Blend (Blur)	블렌드(흐림)	new
+DisplayDeinterlacingMode	Adaptive (FastMAD)	적응형(FastMAD)	new
+CDImageHasher	Computing hash for Track {}/Index {}...	트랙 {}/인덱스 {}의 해시를 계산하는 중...	new
+ControllerType	NeGcon Rumble	네지콘 럼블	new
+ControllerType	NeGcon with Rumble	럼블 지원 네지콘	new
+AnalogController	Cross	×	fix
+AnalogJoystick	Cross	×	fix
+DigitalController	Cross	×	fix
+GunCon	Relative Up	상대 이동 ↑	new
+GunCon	Relative Down	상대 이동 ↓	new
+GunCon	Relative Left	상대 이동 ←	new
+GunCon	Relative Right	상대 이동 →	new
+NeGcon	I Button Deadzone	I 버튼 데드 존	new
+NeGcon	I Button Linearity	I 버튼 선형성	new
+NeGcon	I Button Saturation	I 버튼 포화도	new
+NeGcon	I Scaling	I 배율	new
+NeGcon	II Button Deadzone	II 버튼 데드 존	new
+NeGcon	II Button Linearity	II 버튼 선형성	new
+NeGcon	II Button Saturation	II 버튼 포화도	new
+NeGcon	II Scaling	II 배율	new
+NeGcon	Left Trigger Deadzone	왼쪽 트리거 데드 존	new
+NeGcon	Left Trigger Linearity	왼쪽 트리거 선형성	new
+NeGcon	Left Trigger Saturation	왼쪽 트리거 포화도	new
+NeGcon	Left Trigger Scaling	왼쪽 트리거 배율	new
+NeGcon	Sets deadzone for button I.	I 버튼의 데드 존을 설정합니다.	new
+NeGcon	Sets deadzone for button II.	II 버튼의 데드 존을 설정합니다.	new
+NeGcon	Sets deadzone for left trigger.	왼쪽 트리거의 데드 존을 설정합니다.	new
+NeGcon	Sets deadzone for steering axis.	스티어링 축의 데드 존을 설정합니다.	new
+NeGcon	Sets linearity for button I.	I 버튼의 선형성을 설정합니다.	new
+NeGcon	Sets linearity for button II.	II 버튼의 선형성을 설정합니다.	new
+NeGcon	Sets linearity for left trigger.	왼쪽 트리거의 선형성을 설정합니다.	new
+NeGcon	Sets linearity for steering axis.	스티어링 축의 선형성을 설정합니다.	new
+NeGcon	Sets saturation for button I.	I 버튼의 포화도를 설정합니다.	new
+NeGcon	Sets saturation for button II.	II 버튼의 포화도를 설정합니다.	new
+NeGcon	Sets saturation for left trigger.	왼쪽 트리거의 포화도를 설정합니다.	new
+NeGcon	Sets saturation for steering axis.	스티어링 축의 포화도를 설정합니다.	new
+NeGcon	Sets scaling for button I.	I 버튼의 배율을 설정합니다.	new
+NeGcon	Sets scaling for button II.	II 버튼의 배율을 설정합니다.	new
+NeGcon	Sets scaling for left trigger.	왼쪽 트리거의 배율을 설정합니다.	new
+NeGcon	Sets scaling for steering axis.	스티어링 축의 배율을 설정합니다.	new
+NeGcon	Steering Axis Linearity	스티어링 축 선형성	new
+NeGcon	Steering Axis Saturation	스티어링 축 포화도	new
+NeGcon	Steering Scaling	스티어링 배율	new
+NeGconRumble	A Button	A 버튼	new
+NeGconRumble	Analog Toggle	아날로그 전환	new
+NeGconRumble	B Button	B 버튼	new
+NeGconRumble	D-Pad Down	십자 버튼 ↓	new
+NeGconRumble	D-Pad Left	십자 버튼 ←	new
+NeGconRumble	D-Pad Right	십자 버튼 →	new
+NeGconRumble	D-Pad Up	십자 버튼 ↑	new
+NeGconRumble	I Button	I 버튼	new
+NeGconRumble	II Button	II 버튼	new
+NeGconRumble	Left Trigger	왼쪽 트리거	new
+NeGconRumble	Right Trigger	오른쪽 트리거	new
+NeGconRumble	Sets deadzone size for steering axis.	스티어링 축 데드 존 크기를 설정합니다.	new
+NeGconRumble	Sets the steering axis scaling factor.	스티어링 축 배율을 설정합니다.	new
+NeGconRumble	Start	시작	new
+NeGconRumble	Steering (Twist) Left	스티어링 축(비틀기) 좌측	new
+NeGconRumble	Steering (Twist) Right	스티어링 축(비틀기) 우측	new
+NeGconRumble	Steering Axis Deadzone	스티어링 축 데드 존	new
+NeGconRumble	Steering Axis Sensitivity	스티어링 축 감도	new

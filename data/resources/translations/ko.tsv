@@ -1,0 +1,1306 @@
+# DuckStation (Nintendo Switch) - Korean UI translation
+# Format : context<TAB>source<TAB>translation<TAB>note
+# Escapes: \n = newline, \t = tab, \\ = backslash. Lines starting with # are comments.
+# Keep {}, {0}, %s, %d ... placeholders exactly as in the source column (order included for % placeholders).
+# Empty translation = the English source text is shown.
+# note: new = translated for the Switch build, fix = corrected from the original translation,
+#       (empty) = from the official DuckStation Korean translation by Hackjjang (duckstation-qt_ko.ts, GPL-3.0 era).
+# This file can be overridden without rebuilding: copy it to sdmc:/switch/duckstation/resources/translations/ko.tsv
+FullscreenUI	Change Selection	선택 변경	new
+FullscreenUI	Select	선택	new
+FullscreenUI	Back	뒤로	new
+FullscreenUI	Cancel	취소	
+FullscreenUI	Parent Directory	상위 디렉터리	new
+FullscreenUI	Enter Value	값 입력	new
+FullscreenUI	No resume save state found.	상태 저장을 찾을 수 없어 재개할 수 없습니다.	
+FullscreenUI	Select Disc Image	디스크 이미지 선택	
+FullscreenUI	Could not find any CD/DVD-ROM devices. Please ensure you have a drive connected and sufficient permissions to access it.	CD/DVD-ROM 장치를 찾을 수 없습니다. 드라이브가 연결되어 있고 액세스할 수 있는 권한이 있는지 확인하세요.	new
+FullscreenUI	Select Disc Drive	디스크 드라이브 선택	new
+FullscreenUI	{} is not a valid disc image.	{}은(는) 올바른 디스크 이미지가 아닙니다.	
+FullscreenUI	From File...	파일에서...	
+FullscreenUI	No cheats found for {}.	{}에 대한 치트를 찾을 수 없습니다.	
+FullscreenUI	Cheat List	치트 목록	
+FullscreenUI	{:%H:%M}		
+FullscreenUI	Game List	게임 목록	
+FullscreenUI	Launch a game from images scanned from your game directories.	게임 디렉터리에서 검색한 이미지로 게임을 실행합니다.	
+FullscreenUI	Start Game	게임 시작	new
+FullscreenUI	Launch a game from a file, disc, or starts the console without any disc inserted.	파일이나 디스크로 게임을 실행하거나, 디스크 없이 콘솔을 시작합니다.	new
+FullscreenUI	Settings	설정	
+FullscreenUI	Changes settings for the application.	프로그램 설정을 변경합니다.	new
+FullscreenUI	Exit	종료	
+FullscreenUI	Return to desktop mode, or exit the application.	데스크톱 모드로 돌아가거나 프로그램을 종료합니다.	new
+FullscreenUI	About	정보	new
+FullscreenUI	Resume Last Session	마지막 세션 재개	new
+FullscreenUI	Toggle Fullscreen	전체 화면 전환	new
+FullscreenUI	Navigate	이동	new
+FullscreenUI	Start File	파일 시작	
+FullscreenUI	Launch a game by selecting a file/disc image.	파일/디스크 이미지를 선택하여 게임을 실행합니다.	
+FullscreenUI	Start Disc	디스크 시작	new
+FullscreenUI	Start a game from a disc in your PC's DVD drive.	PC의 DVD 드라이브에 있는 디스크로 게임을 시작합니다.	new
+FullscreenUI	Start BIOS	바이오스 시작	
+FullscreenUI	Start the console without any disc inserted.	디스크를 삽입하지 않은 상태에서 콘솔을 시작합니다.	
+FullscreenUI	Return to the previous menu.	이전 메뉴로 돌아갑니다.	new
+FullscreenUI	Load Global State	전역 상태 불러오기	new
+FullscreenUI	Exit DuckStation	DuckStation 종료	new
+FullscreenUI	Completely exits the application, returning you to your desktop.	프로그램을 완전히 종료합니다.	new
+FullscreenUI	Desktop Mode	데스크톱 모드	new
+FullscreenUI	Exits Big Picture mode, returning to the desktop interface.	빅픽처 모드를 종료하고 데스크톱 화면으로 돌아갑니다.	new
+FullscreenUI	-	-	
+FullscreenUI	No Binding	할당 없음	
+FullscreenUI	Set Input Binding	입력 할당 설정	
+FullscreenUI	Setting {} binding {}.	할당 {} 설정 {}.	
+FullscreenUI	Push a controller button or axis now.	컨트롤러 버튼이나 축을 누릅니다.	
+FullscreenUI	Timing out in {:.0f} seconds...	{:.0f}초 후 시간 초과...	
+FullscreenUI	Unknown	알 수 없음	
+FullscreenUI	Use Global Setting	전체 설정 사용	
+FullscreenUI	OK	확인	
+FullscreenUI	Default	기본값	
+FullscreenUI	Automatic mapping failed, no devices are available.	자동 매핑에 실패하여, 사용할 수 있는 장치가 없습니다.	
+FullscreenUI	Select Device	장치 선택	
+FullscreenUI	Automatic mapping completed for {}.	{}에 대한 자동 매핑이 완료되었습니다.	
+FullscreenUI	Automatic mapping failed for {}.	{}에 대한 자동 매핑에 실패했습니다.	
+FullscreenUI	Borderless Fullscreen	전체 창 화면	
+FullscreenUI	Game settings initialized with global settings for '{}'.	게임 설정이 '{}'에 대한 전역 설정으로 초기화되었습니다.	
+FullscreenUI	Game settings have been cleared for '{}'.	'{}'에 대한 게임 설정이 지워졌습니다.	
+FullscreenUI	Console Settings	콘솔 설정	
+FullscreenUI	Interface Settings	인터페이스 설정	
+FullscreenUI	Summary	개요	
+FullscreenUI	BIOS Settings	바이오스 설정	
+FullscreenUI	Controller Settings	컨트롤러 설정	
+FullscreenUI	Emulation Settings	에뮬레이션 설정	
+FullscreenUI	Graphics Settings	그래픽 설정	new
+FullscreenUI	Hotkey Settings	단축키 설정	
+FullscreenUI	Memory Card Settings	메모리 카드 설정	
+FullscreenUI	Achievements Settings	도전 과제 설정	
+FullscreenUI	Audio Settings	음향 설정	
+FullscreenUI	Post-Processing Settings	후처리 설정	
+FullscreenUI	Advanced Settings	고급 설정	
+FullscreenUI	Change Page	페이지 변경	new
+FullscreenUI	Details	상세 정보	
+FullscreenUI	Title	타이틀	
+FullscreenUI	Game title copied to clipboard.	게임 제목이 클립보드에 저장되었습니다.	
+FullscreenUI	Serial	일련번호	
+FullscreenUI	Game serial copied to clipboard.	게임 시리얼이 클립보드에 저장되었습니다.	
+FullscreenUI	Type	유형	
+FullscreenUI	Game type copied to clipboard.	게임 유형이 클립보드에 저장되었습니다.	
+FullscreenUI	Region	지역 코드	
+FullscreenUI	Game region copied to clipboard.	게임 지역이 클립보드에 저장되었습니다.	
+FullscreenUI	Compatibility Rating	호환성 평가	
+FullscreenUI	Game compatibility rating copied to clipboard.	게임 호환성 등급이 클립보드에 저장되었습니다.	
+FullscreenUI	Path	경로	
+FullscreenUI	Game path copied to clipboard.	게임 경로가 클립보드에 저장되었습니다.	
+FullscreenUI	Details unavailable for game not scanned in game list.	게임 목록에서 검색되지 않은 게임의 세부 정보를 확인할 수 없습니다.	
+FullscreenUI	Options	옵션	
+FullscreenUI	Copy Settings	설정 복사	
+FullscreenUI	Copies the current global settings to this game.	현재 전역 설정을 이 게임에 복사합니다.	
+FullscreenUI	Clear Settings	설정 지우기	
+FullscreenUI	Clears all settings set for this game.	이 게임의 모든 설정을 지웁니다.	
+FullscreenUI	Behavior	동작	
+FullscreenUI	Pause On Start	시작 시, 일시 중지	
+FullscreenUI	Pauses the emulator when a game is started.	게임이 시작되면 에뮬레이터를 일시 중지합니다.	
+FullscreenUI	Pause On Focus Loss	초점 손실 시, 일시 중지	
+FullscreenUI	Pauses the emulator when you minimize the window or switch to another application, and unpauses when you switch back.	창을 최소화하거나 다른 애플리케이션으로 전환하면 에뮬레이터가 일시 중지되고 다시 전환하면 일시 중지가 해제됩니다.	
+FullscreenUI	Confirm Power Off	전원 끔 확인	
+FullscreenUI	Determines whether a prompt will be displayed to confirm shutting down the emulator/game when the hotkey is pressed.	단축키를 눌렀을 때 에뮬레이터/게임 종료를 확인하는 메시지를 표시할지 여부를 결정합니다.	
+FullscreenUI	Save State On Exit	종료 시, 상태 저장	
+FullscreenUI	Automatically saves the emulator state when powering down or exiting. You can then resume directly from where you left off next time.	전원을 끄거나 종료할 때 에뮬레이터 상태를 자동으로 저장합니다. 그러면 다음 번에 중단한 지점부터 바로 다시 시작할 수 있습니다.	
+FullscreenUI	Start Fullscreen	전체 화면 시작	
+FullscreenUI	Automatically switches to fullscreen mode when the program is started.	프로그램이 시작되면 자동으로 전체 화면 모드로 전환됩니다.	
+FullscreenUI	Double-Click Toggles Fullscreen	두 번 클릭하면 전체 화면 전환	
+FullscreenUI	Switches between full screen and windowed when the window is double-clicked.	창을 두 번 클릭하면 전체 화면과 창 사이를 전환합니다.	
+FullscreenUI	Hide Cursor In Fullscreen	전체 화면에서 커서 숨기기	
+FullscreenUI	Hides the mouse pointer/cursor when the emulator is in fullscreen mode.	에뮬레이터가 전체 화면 모드일 때, 마우스 포인터/커서를 숨깁니다.	
+FullscreenUI	Inhibit Screensaver	화면 보호기 실행 금지	
+FullscreenUI	Prevents the screen saver from activating and the host from sleeping while emulation is running.	에뮬레이션이 실행되는 동안 화면 보호기가 활성화되지 않고 호스트가 절전 모드로 전환되지 않도록 합니다.	
+FullscreenUI	Apply Per-Game Settings	게임별 설정 적용	
+FullscreenUI	When enabled, per-game settings will be applied, and incompatible enhancements will be disabled.	활성화하면 게임별 설정이 적용되며 호환되지 않는 개선 사항은 비활성화됩니다.	
+FullscreenUI	Use Light Theme	라이트 테마 사용	
+FullscreenUI	Uses a light coloured theme instead of the default dark theme.	기본 다크 테마 대신 밝은 색상의 테마를 사용합니다.	
+FullscreenUI	Swap confirm and back button	확인/뒤로 버튼 바꾸기	new
+FullscreenUI	In menu swap the face buttons used for confirmation and returning.	메뉴에서 확인과 뒤로 가기에 쓰는 버튼을 서로 바꿉니다.	new
+FullscreenUI	UI Language	사용자 인터페이스 언어	
+FullscreenUI	Chooses the language used for UI elements.	사용자 인터페이스 요소에 사용할 언어를 선택합니다.	
+FullscreenUI	Integration	통합	
+FullscreenUI	Enable Discord Presence	디스코드 참석 활성화	
+FullscreenUI	Shows the game you are currently playing as part of your profile in Discord.	현재 디스코드에서 프로필의 일부로 플레이 중인 게임을 표시합니다.	
+FullscreenUI	On-Screen Display	화면 표시(OSD)	
+FullscreenUI	OSD Scale	OSD 스케일	
+FullscreenUI	Determines how large the on-screen messages and monitor are.	화면 메시지와 모니터의 크기를 결정합니다.	
+FullscreenUI	Show OSD Messages	OSD 메시지 표시	
+FullscreenUI	Shows on-screen-display messages when events occur.	이벤트가 발생하면 화면 표시기에 메시지를 표시합니다.	
+FullscreenUI	Show Speed	속도 표시	
+FullscreenUI	Shows the current emulation speed of the system in the top-right corner of the display as a percentage.	디스플레이의 오른쪽 상단에 시스템의 현재 에뮬레이션 속도를 백분율로 표시합니다.	
+FullscreenUI	Show FPS	FPS 표시	
+FullscreenUI	Shows the number of frames (or v-syncs) displayed per second by the system in the top-right corner of the display.	디스플레이 오른쪽 상단에 시스템이 초당 표시하는 프레임 수(혹은 수직 동기화)를 표시합니다.	
+FullscreenUI	Show GPU Statistics	GPU 통계 표시	new
+FullscreenUI	Shows information about the emulated GPU in the top-right corner of the display.	디스플레이 오른쪽 상단에 에뮬레이트된 GPU 정보를 표시합니다.	new
+FullscreenUI	Show Latency Statistics	지연 시간 통계 표시	new
+FullscreenUI	Shows information about input and audio latency in the top-right corner of the display.	디스플레이 오른쪽 상단에 입력 및 음향 지연 시간 정보를 표시합니다.	new
+FullscreenUI	Show CPU Usage	CPU 사용량 표시	
+FullscreenUI	Shows the host's CPU usage based on threads in the top-right corner of the display.	디스플레이 오른쪽 상단에 스레드를 기준으로 호스트의 CPU 사용량을 표시합니다.	
+FullscreenUI	Show GPU Usage	GPU 사용량 표시	
+FullscreenUI	Shows the host's GPU usage in the top-right corner of the display.	디스플레이 오른쪽 상단에 호스트의 GPU 사용량을 표시합니다.	
+FullscreenUI	Show Frame Times	프레임 시간 표시	
+FullscreenUI	Shows a visual history of frame times in the upper-left corner of the display.	디스플레이의 왼쪽 상단 모서리에 프레임 시간의 시각적 기록을 표시합니다.	
+FullscreenUI	Show Resolution	해상도 표시	
+FullscreenUI	Shows the current rendering resolution of the system in the top-right corner of the display.	디스플레이 오른쪽 상단에 시스템의 현재 렌더링 해상도를 표시합니다.	
+FullscreenUI	Show Controller Input	컨트롤러 입력 표시	
+FullscreenUI	Shows the current controller state of the system in the bottom-left corner of the display.	디스플레이 왼쪽 하단에 시스템의 현재 컨트롤러 상태를 표시합니다.	
+FullscreenUI	BIOS Selection	바이오스 선택	
+FullscreenUI	BIOS for {}	{}용 바이오스	
+FullscreenUI	BIOS to use when emulating {} consoles.	{} 콘솔을 에뮬레이트할 때 사용할 바이오스입니다.	fix
+FullscreenUI	Auto-Detect	자동 감지	
+FullscreenUI	BIOS Directory	바이오스 디렉터리	
+FullscreenUI	Patches	패치	
+FullscreenUI	Enable Fast Boot	고속 부팅 활성화	
+FullscreenUI	Patches the BIOS to skip the boot animation. Safe to enable.	부팅 애니메이션을 건너뛰도록 BIOS를 패치합니다. 활성화해도 안전합니다.	
+FullscreenUI	Enable TTY Logging	TTY 로그 기록 활성화	
+FullscreenUI	Logs BIOS calls to printf(). Not all games contain debugging messages.	printf()에 대한 바이오스 호출을 기록합니다. 모든 게임에 디버깅 메시지가 포함되는 것은 아닙니다.	
+FullscreenUI	2x (Quad Speed)	2배(4배속)	
+FullscreenUI	3x (6x Speed)	3배(6배속)	
+FullscreenUI	None (Double Speed)	없음(2배속)	
+FullscreenUI	4x (8x Speed)	4배(8배속)	
+FullscreenUI	5x (10x Speed)	5배(10배속)	
+FullscreenUI	6x (12x Speed)	6배(12배속)	
+FullscreenUI	7x (14x Speed)	7배(14배속)	
+FullscreenUI	8x (16x Speed)	8배(16배속)	
+FullscreenUI	9x (18x Speed)	9배(18배속)	
+FullscreenUI	10x (20x Speed)	10배(20배속)	
+FullscreenUI	Infinite/Instantaneous	무한/즉시	
+FullscreenUI	None (Normal Speed)	없음(정상 속도)	
+FullscreenUI	2x	2배	
+FullscreenUI	3x	3배	
+FullscreenUI	4x	4배	
+FullscreenUI	5x	5배	
+FullscreenUI	6x	6배	
+FullscreenUI	7x	7배	
+FullscreenUI	8x	8배	
+FullscreenUI	9x	9배	
+FullscreenUI	10x	10배	
+FullscreenUI	Determines the emulated hardware type.	에뮬레이트된 하드웨어 유형을 결정합니다.	
+FullscreenUI	Enable 8MB RAM	8MB RAM 활성화	
+FullscreenUI	Enables an additional 6MB of RAM to obtain a total of 2+6 = 8MB, usually present on dev consoles.	6MB의 RAM을 추가로 확보하여 총 2+6=8MB를 확보할 수 있으며, 이는 일반적으로 개발 콘솔에 존재합니다.	
+FullscreenUI	Disable All Enhancements	모든 추가 기능 비활성화	
+FullscreenUI	Temporarily disables all enhancements, useful when testing.	테스트 시, 유용한 모든 개선 사항을 일시적으로 비활성화합니다.	
+FullscreenUI	Enable Cheats	치트 활성화	new
+FullscreenUI	Automatically loads and applies cheats on game start. Cheats can break games and saves.	게임을 시작할 때 치트를 자동으로 불러와 적용합니다. 치트는 게임과 저장 데이터를 손상시킬 수 있습니다.	new
+FullscreenUI	CPU Emulation	CPU 에뮬레이션	
+FullscreenUI	Execution Mode	실행 모드	
+FullscreenUI	Determines how the emulated CPU executes instructions.	에뮬레이트된 CPU가 명령을 실행하는 방식을 결정합니다.	
+FullscreenUI	Enable Overclocking	오버클럭 활성화	
+FullscreenUI	When this option is chosen, the clock speed set below will be used.	이 옵션을 선택하면 아래에 설정된 클럭 속도가 사용됩니다.	
+FullscreenUI	Overclocking Percentage	오버클럭 비율	
+FullscreenUI	Selects the percentage of the normal clock speed the emulated hardware will run at.	에뮬레이트된 하드웨어가 실행될 정상 클럭 속도의 배율을 선택합니다.	
+FullscreenUI	Enable Recompiler ICache	리컴파일러 명령어 캐시 활성화	
+FullscreenUI	Makes games run closer to their console framerate, at a small cost to performance.	성능 저하 없이 게임을 콘솔 프레임 속도에 가깝게 실행할 수 있습니다.	
+FullscreenUI	CD-ROM Emulation	CD-ROM 에뮬레이션	
+FullscreenUI	Read Speedup	읽기 속도 향상	
+FullscreenUI	Speeds up CD-ROM reads by the specified factor. May improve loading speeds in some games, and break others.	CD-ROM 읽기 속도를 지정된 비율만큼 높입니다. 일부 게임에서는 로딩 속도가 향상되고 다른 게임에서는 속도가 저하될 수 있습니다.	
+FullscreenUI	Seek Speedup	속도 향상	
+FullscreenUI	Speeds up CD-ROM seeks by the specified factor. May improve loading speeds in some games, and break others.	CD-ROM 검색 속도를 지정된 비율만큼 높입니다. 일부 게임에서는 로딩 속도가 향상되고 다른 게임에서는 속도가 저하될 수 있습니다.	
+FullscreenUI	Readahead Sectors	리드헤드 섹터	
+FullscreenUI	Reduces hitches in emulation by reading/decompressing CD data asynchronously on a worker thread.	작업자 스레드에서 CD 데이터를 비동기적으로 읽거나 압축을 풀어 에뮬레이션의 중단을 줄입니다.	
+FullscreenUI	%d sectors	%d섹터	new
+FullscreenUI	Preload Images to RAM	RAM에 이미지 미리 불러오기	
+FullscreenUI	Loads the game image into RAM. Useful for network paths that may become unreliable during gameplay.	게임 이미지를 RAM에 불러옵니다. 게임 플레이 중 네트워크 경로가 불안정한 경우에 유용합니다.	
+FullscreenUI	Apply Image Patches	이미지 패치 적용	
+FullscreenUI	Automatically applies patches to disc images when they are present, currently only PPF is supported.	디스크 이미지에 패치가 있을 때 자동으로 패치를 적용하며, 현재는 PPF만 지원됩니다.	
+FullscreenUI	Unlimited	무제한	
+FullscreenUI	20% [12 FPS (NTSC) / 10 FPS (PAL)]	20% [12fps(NTSC)/10fps(PAL)]	
+FullscreenUI	30% [18 FPS (NTSC) / 15 FPS (PAL)]	30% [18fps(NTSC)/15fps(PAL)]	
+FullscreenUI	40% [24 FPS (NTSC) / 20 FPS (PAL)]	40% [24fps(NTSC)/20fps(PAL)]	
+FullscreenUI	50% [30 FPS (NTSC) / 25 FPS (PAL)]	50% [30fps(NTSC)/25fps(PAL)]	
+FullscreenUI	60% [36 FPS (NTSC) / 30 FPS (PAL)]	60% [36fps(NTSC)/30fps(PAL)]	
+FullscreenUI	70% [42 FPS (NTSC) / 35 FPS (PAL)]	70% [42fps(NTSC)/35fps(PAL)]	
+FullscreenUI	80% [48 FPS (NTSC) / 40 FPS (PAL)]	80% [48fps(NTSC)/40fps(PAL)]	
+FullscreenUI	90% [54 FPS (NTSC) / 45 FPS (PAL)]	90% [54fps(NTSC)/45fps(PAL)]	
+FullscreenUI	100% [60 FPS (NTSC) / 50 FPS (PAL)]	100% [60fps(NTSC)/50fps(PAL)]	
+FullscreenUI	125% [75 FPS (NTSC) / 62 FPS (PAL)]	125% [75fps(NTSC)/62fps(PAL)]	
+FullscreenUI	150% [90 FPS (NTSC) / 75 FPS (PAL)]	150% [90fps(NTSC)/75fps(PAL)]	
+FullscreenUI	175% [105 FPS (NTSC) / 87 FPS (PAL)]	175% [105fps(NTSC)/87fps(PAL)]	
+FullscreenUI	200% [120 FPS (NTSC) / 100 FPS (PAL)]	200% [120fps(NTSC)/100fps(PAL)]	
+FullscreenUI	250% [150 FPS (NTSC) / 125 FPS (PAL)]	250% [150fps(NTSC)/125fps(PAL)]	
+FullscreenUI	300% [180 FPS (NTSC) / 150 FPS (PAL)]	300% [180fps(NTSC)/150fps(PAL)]	
+FullscreenUI	350% [210 FPS (NTSC) / 175 FPS (PAL)]	350% [210fps(NTSC)/175fps(PAL)]	
+FullscreenUI	400% [240 FPS (NTSC) / 200 FPS (PAL)]	400% [240fps(NTSC)/200fps(PAL)]	
+FullscreenUI	450% [270 FPS (NTSC) / 225 FPS (PAL)]	450% [270fps(NTSC)/225fps(PAL)]	
+FullscreenUI	500% [300 FPS (NTSC) / 250 FPS (PAL)]	500% [300fps(NTSC)/250fps(PAL)]	
+FullscreenUI	600% [360 FPS (NTSC) / 300 FPS (PAL)]	600% [360fps(NTSC)/300fps(PAL)]	
+FullscreenUI	700% [420 FPS (NTSC) / 350 FPS (PAL)]	700% [420fps(NTSC)/350fps(PAL)]	
+FullscreenUI	800% [480 FPS (NTSC) / 400 FPS (PAL)]	800% [480fps(NTSC)/400fps(PAL)]	
+FullscreenUI	900% [540 FPS (NTSC) / 450 FPS (PAL)]	900% [540fps(NTSC)/450fps(PAL)]	
+FullscreenUI	1000% [600 FPS (NTSC) / 500 FPS (PAL)]	1000% [600fps(NTSC)/500fps(PAL)]	
+FullscreenUI	Speed Control	속도 조절	
+FullscreenUI	Emulation Speed	에뮬레이션 속도	
+FullscreenUI	Sets the target emulation speed. It is not guaranteed that this speed will be reached on all systems.	목표 에뮬레이션 속도를 설정합니다. 모든 시스템에서 이 속도에 도달할 수 있다는 보장은 없습니다.	
+FullscreenUI	Fast Forward Speed	빨리 감기 속도	
+FullscreenUI	Sets the fast forward speed. It is not guaranteed that this speed will be reached on all systems.	빨리 감기 속도를 설정합니다. 모든 시스템에서 이 속도에 도달할 수 있다는 보장은 없습니다.	
+FullscreenUI	Turbo Speed	터보 속도	
+FullscreenUI	Sets the turbo speed. It is not guaranteed that this speed will be reached on all systems.	터보 속도를 설정합니다. 모든 시스템에서 이 속도에 도달할 수 있다는 보장은 없습니다.	
+FullscreenUI	Latency Control	지연 시간 제어	new
+FullscreenUI	Vertical Sync (VSync)	수직 동기화(VSync)	new
+FullscreenUI	Synchronizes presentation of the console's frames to the host. GSync/FreeSync users should enable Optimal Frame Pacing instead.	콘솔 프레임의 표시를 호스트와 동기화합니다. GSync/FreeSync 사용자는 대신 최적의 프레임 속도를 활성화하세요.	new
+FullscreenUI	Sync To Host Refresh Rate	호스트 새로고침 속도에 동기화	
+FullscreenUI	Adjusts the emulation speed so the console's refresh rate matches the host when VSync is enabled.	수직 동기화가 활성화된 경우 콘솔의 재생률이 호스트와 일치하도록 에뮬레이션 속도를 조정합니다.	new
+FullscreenUI	Optimal Frame Pacing	최적의 프레임 속도	
+FullscreenUI	Ensures every frame generated is displayed for optimal pacing. Enable for variable refresh displays, such as GSync/FreeSync. Disable if you are having speed or sound issues.	생성된 모든 프레임이 최적의 페이싱으로 표시되도록 합니다. GSync/FreeSync 같은 가변 재생률 디스플레이에서는 활성화하고, 속도 또는 사운드 문제가 있으면 비활성화합니다.	new
+FullscreenUI	Reduce Input Latency	입력 지연 줄이기	new
+FullscreenUI	Reduces input latency by delaying the start of frame until closer to the presentation time.	프레임 시작을 화면 표시 시점에 가깝게 늦춰 입력 지연을 줄입니다.	new
+FullscreenUI	Frame Time Buffer	프레임 시간 버퍼	new
+FullscreenUI	Specifies the amount of buffer time added, which reduces the additional sleep time introduced.	추가할 버퍼 시간을 지정하며, 그만큼 추가로 발생하는 대기 시간이 줄어듭니다.	new
+FullscreenUI	Runahead/Rewind	빨리 감기/되감기	
+FullscreenUI	Enable Rewinding	되감기 활성화	
+FullscreenUI	Saves state periodically so you can rewind any mistakes while playing.	주기적으로 상태를 저장하여 플레이 중 실수한 부분을 되돌릴 수 있습니다.	
+FullscreenUI	Rewind Save Frequency	저장 빈도 되감기	
+FullscreenUI	How often a rewind state will be created. Higher frequencies have greater system requirements.	되감기 상태가 생성되는 빈도입니다. 주파수가 높을수록 시스템 요구 사항이 커집니다.	
+FullscreenUI	%.2f Seconds	%.2f초	new
+FullscreenUI	Rewind Save Slots	저장 슬롯 되감기	
+FullscreenUI	How many saves will be kept for rewinding. Higher values have greater memory requirements.	되감기를 위해 얼마나 많은 저장을 보관할지 설정합니다. 값이 클수록 메모리 요구량이 커집니다.	
+FullscreenUI	%d Frames	%d프레임	new
+FullscreenUI	1 Frame	1프레임	
+FullscreenUI	2 Frames	2프레임	
+FullscreenUI	3 Frames	3프레임	
+FullscreenUI	Disabled	비활성화	
+FullscreenUI	4 Frames	4프레임	
+FullscreenUI	5 Frames	5프레임	
+FullscreenUI	6 Frames	6프레임	
+FullscreenUI	7 Frames	7프레임	
+FullscreenUI	10 Frames	10프레임	
+FullscreenUI	8 Frames	8프레임	
+FullscreenUI	9 Frames	9프레임	
+FullscreenUI	Runahead	빨리 감기	
+FullscreenUI	Simulates the system ahead of time and rolls back/replays to reduce input lag. Very high system requirements.	시스템을 미리 시뮬레이션하고 롤백/재생하여 입력 지연을 줄입니다. 시스템 요구 사항이 매우 높습니다.	
+FullscreenUI	Rewind is disabled because runahead is enabled. Runahead will significantly increase system requirements.	선행 실행이 활성화되어 되감기가 비활성화되었습니다. 선행 실행을 사용하면 시스템 요구 사항이 크게 증가합니다.	
+FullscreenUI	Rewind for {0} frames, lasting {1:.2f} seconds will require up to {2} MB of RAM and {3} MB of VRAM.	{0}프레임을 되감고 {1:.2f}초 동안 지속하려면 최대 {2}MB의 RAM과 {3}MB의 VRAM이 필요합니다.	
+FullscreenUI	Rewind is not enabled. Please note that enabling rewind may significantly increase system requirements.	되감기가 활성화되어 있지 않습니다. 되감기를 활성화하면 시스템 요구 사항이 크게 증가할 수 있습니다.	
+FullscreenUI	Per-game controller configuration initialized with global settings.	글로벌 설정으로 초기화된 게임별 컨트롤러 구성.	
+FullscreenUI	No input profiles available.	사용 가능한 입력 프로필이 없습니다.	
+FullscreenUI	Load Profile	프로필 불러오기	
+FullscreenUI	Failed to load '{}'.	'{}'을(를) 불러오지 못했습니다.	
+FullscreenUI	Input profile '{}' loaded.	입력 프로필 '{}'을(를) 불러왔습니다.	
+FullscreenUI	Input profile '{}' saved.	입력 프로필 '{}'이(가) 저장되었습니다.	
+FullscreenUI	Failed to save input profile '{}'.	입력 프로필 '{}'을(를) 저장하지 못했습니다.	
+FullscreenUI	Save Profile	프로필 저장	
+FullscreenUI	Enter the name of the input profile you wish to create.	만들려는 입력 프로필의 이름을 입력합니다.	
+FullscreenUI	Create	생성	
+FullscreenUI	Create New...	새로 만들기...	new
+FullscreenUI	Controller settings reset to default.	컨트롤러 설정이 기본값으로 초기화됩니다.	
+FullscreenUI	Configuration	설정	
+FullscreenUI	Per-Game Configuration	게임별 설정	
+FullscreenUI	Uses game-specific settings for controllers for this game.	이 게임의 컨트롤러에 게임별 설정을 사용합니다.	
+FullscreenUI	Copy Global Settings	전역 설정 복사	
+FullscreenUI	Copies the global controller configuration to this game.	전역 컨트롤러 구성을 이 게임에 복사합니다.	
+FullscreenUI	Reset Settings	설정 초기화	
+FullscreenUI	Resets all configuration to defaults (including bindings).	모든 구성을 기본값으로 다시 설정합니다(할당 포함).	
+FullscreenUI	Replaces these settings with a previously saved input profile.	이러한 설정을 이전에 저장한 입력 프로필로 바꿉니다.	
+FullscreenUI	Stores the current settings to an input profile.	현재 설정을 입력 프로필에 저장합니다.	
+FullscreenUI	Input Sources	입력 소스	
+FullscreenUI	Enable SDL Input Source	SDL 입력 소스 활성화	
+FullscreenUI	The SDL input source supports most controllers.	SDL 입력 소스는 대부분의 컨트롤러를 지원합니다.	
+FullscreenUI	SDL DualShock 4 / DualSense Enhanced Mode	SDL 듀얼쇼크 4 / 듀얼센스 강화 모드	
+FullscreenUI	Provides vibration and LED control support over Bluetooth.	블루투스를 통해 진동 및 LED 제어를 지원합니다.	
+FullscreenUI	Enable XInput Input Source	XInput 입력 소스 활성화	
+FullscreenUI	The XInput source provides support for XBox 360/XBox One/XBox Series controllers.	XInput 소스는 XBox 360/XBox One/XBox 시리즈 컨트롤러를 지원합니다.	
+FullscreenUI	Multitap	멀티탭	
+FullscreenUI	Multitap Mode	멀티탭 모드	
+FullscreenUI	Enables an additional three controller slots on each port. Not supported in all games.	각 포트에 3개의 컨트롤러 슬롯을 추가로 사용할 수 있습니다. 모든 게임에서 지원되지는 않습니다.	
+FullscreenUI	Controller Port {}{}	컨트롤러 포트 {}{}	
+FullscreenUI	Controller Port {}	컨트롤러 포트 {}	
+FullscreenUI	Controller Type	컨트롤러 유형	
+FullscreenUI	Port {} Controller Type	포트 {} 컨트롤러 유형	
+FullscreenUI	Automatic Mapping	자동 매핑	
+FullscreenUI	Attempts to map the selected port to a chosen controller.	선택한 포트를 선택한 컨트롤러에 매핑하려고 시도합니다.	
+FullscreenUI	Controller Port {}{} Macros	컨트롤러 포트 {}{} 매크로	
+FullscreenUI	Controller Port {} Macros	컨트롤러 포트 {} 매크로	
+FullscreenUI	Macro {} Trigger	매크로 {} 트리거	
+FullscreenUI	Macro {} Buttons	매크로 {} 버튼	
+FullscreenUI	Select Macro {} Binds	매크로 {} 할당 선택	
+FullscreenUI	Macro {} Frequency	매크로 {} 빈도	
+FullscreenUI	{} Frames	{}프레임	
+FullscreenUI	Toggle every %d frames	%d 프레임마다 전환	
+FullscreenUI	Controller Port {}{} Settings	컨트롤러 포트 {}{} 설정	
+FullscreenUI	Controller Port {} Settings	컨트롤러 포트 {} 설정	
+FullscreenUI	Settings and Operations	설정 및 조작	
+FullscreenUI	Memory Card Directory	메모리 카드 디렉터리	
+FullscreenUI	Reset Memory Card Directory	메모리 카드 디렉터리 초기화	
+FullscreenUI	Resets memory card directory to default (user directory).	메모리 카드 디렉터리를 기본값(사용자 디렉터리)으로 다시 설정합니다.	
+FullscreenUI	Use Single Card For Multi-Disc Games	멀티 디스크 게임에 단일 카드 사용	
+FullscreenUI	When playing a multi-disc game and using per-game (title) memory cards, use a single memory card for all discs.	멀티 디스크 게임을 플레이하고 게임 타이틀별 메모리 카드를 사용하는 경우 모든 디스크에 단일 메모리 카드를 사용하십시오.	
+FullscreenUI	Memory Card Port {}	메모리 카드 포트 {}	
+FullscreenUI	Memory Card {} Type	메모리 카드 {} 유형	
+FullscreenUI	Sets which sort of memory card image will be used for slot {}.	슬롯 {}에 사용할 메모리 카드 이미지 종류를 설정합니다.	
+FullscreenUI	Shared Card Name	공유 카드 이름	
+FullscreenUI	The selected memory card image will be used in shared mode for this slot.	선택한 메모리 카드 이미지는 이 슬롯의 공유 모드에서 사용됩니다.	
+FullscreenUI	Automatic based on window size	창 크기에 따라 자동 설정	
+FullscreenUI	1x	1배	
+FullscreenUI	3x (for 720p)	3배(720p용)	
+FullscreenUI	5x (for 1080p)	5배(1080p용)	
+FullscreenUI	6x (for 1440p)	6배(1440p용)	
+FullscreenUI	9x (for 4K)	9배(4K용)	
+FullscreenUI	11x	11배	
+FullscreenUI	12x	12배	
+FullscreenUI	13x	13배	
+FullscreenUI	14x	14배	
+FullscreenUI	15x	15배	
+FullscreenUI	16x	16배	
+FullscreenUI	Device Settings	장치 설정	
+FullscreenUI	GPU Renderer	GPU 렌더러	
+FullscreenUI	Chooses the backend to use for rendering the console/game visuals.	콘솔/게임 비주얼 렌더링에 사용할 후단부를 선택합니다.	
+FullscreenUI	GPU Adapter	GPU 어댑터	
+FullscreenUI	Selects the GPU to use for rendering.	렌더링에 사용할 GPU를 선택합니다.	
+FullscreenUI	GPU adapter will be applied after restarting.	다시 시작 후, GPU 어댑터가 적용됩니다.	
+FullscreenUI	Fullscreen Resolution	전체 화면 해상도	
+FullscreenUI	Selects the resolution to use in fullscreen modes.	전체 화면 모드에서 사용할 해상도를 선택합니다.	
+FullscreenUI	Resolution change will be applied after restarting.	해상도 변경은 다시 시작 후 적용됩니다.	
+FullscreenUI	Use Blit Swap Chain	블리트 스왑 체인 사용	
+FullscreenUI	Uses a blit presentation model instead of flipping. This may be needed on some systems.	뒤집기 대신 블리트 프레젠테이션 모델을 사용합니다. 일부 시스템에서는 이 모델이 필요할 수 있습니다.	
+FullscreenUI	Threaded Presentation	스레드 프레젠테이션	
+FullscreenUI	Presents frames on a background thread when fast forwarding or vsync is disabled.	빨리 감기 또는 동기화가 비활성화되어 있을 때 백그라운드 스레드에 프레임을 표시합니다.	
+FullscreenUI	Threaded Rendering	스레드 렌더링	
+FullscreenUI	Uses a second thread for drawing graphics. Speed boost, and safe to use.	그래픽 그리기에 세컨드 스레드를 사용합니다. 속도가 빨라지고 안전하게 사용할 수 있습니다.	
+FullscreenUI	Use Software Renderer For Readbacks	리드백에 소프트웨어 렌더러 사용	
+FullscreenUI	Runs the software renderer in parallel for VRAM readbacks. On some systems, this may result in greater performance.	VRAM 읽기백을 위해 소프트웨어 렌더러를 병렬로 실행합니다. 일부 시스템에서는 성능이 향상될 수 있습니다.	
+FullscreenUI	Rendering	렌더링	
+FullscreenUI	Internal Resolution	내부 해상도	new
+FullscreenUI	Scales internal VRAM resolution by the specified multiplier. Some games require 1x VRAM resolution.	지정된 승수만큼 내부 VRAM 해상도를 조정합니다. 일부 게임에는 1x VRAM 해상도가 필요합니다.	
+FullscreenUI	Smooths out the blockiness of magnified textures on 3D objects.	3D 오브젝트에서 확대된 텍스처의 뭉개짐을 부드럽게 처리합니다.	
+FullscreenUI	Texture Filtering	택스처 필터링	
+FullscreenUI	Line Detection	선 감지	new
+FullscreenUI	Attempts to detect one pixel high/wide lines that rely on non-upscaled rasterization behavior, filling in gaps introduced by upscaling.	업스케일하지 않은 래스터화 동작에 의존하는 1픽셀 높이/너비의 선을 감지하여 업스케일링으로 생긴 틈을 메웁니다.	new
+FullscreenUI	True Color Rendering	트루 컬러 렌더링	
+FullscreenUI	Disables dithering and uses the full 8 bits per channel of color information.	디더링을 비활성화하고 채널당 전체 8비트 컬러 정보를 사용합니다.	
+FullscreenUI	True Color Debanding	트루 컬러 디밴딩	new
+FullscreenUI	Applies modern dithering techniques to further smooth out gradients when true color is enabled.	트루 컬러가 활성화된 경우 최신 디더링 기법을 적용하여 그라데이션을 더욱 부드럽게 만듭니다.	new
+FullscreenUI	Widescreen Hack	와일드스크린 핵	
+FullscreenUI	Increases the field of view from 4:3 to the chosen display aspect ratio in 3D games.	3D 게임에서 시야각을 4:3에서 선택한 디스플레이 종횡비로 늘립니다.	
+FullscreenUI	PGXP Geometry Correction	PGXP 기하학 보정	
+FullscreenUI	Reduces "wobbly" polygons by attempting to preserve the fractional component through memory transfers.	메모리 전송을 통해 분수 구성 요소를 보존하려고 시도하여 "흔들리는" 폴리곤을 줄입니다.	
+FullscreenUI	Screen Display	화면 표시	
+FullscreenUI	Aspect Ratio	종횡비	
+FullscreenUI	Changes the aspect ratio used to display the console's output to the screen.	콘솔의 출력을 화면에 표시하는 데 사용되는 종횡비를 변경합니다.	
+FullscreenUI	Deinterlacing Mode	디인터레이싱 모드	new
+FullscreenUI	Determines which algorithm is used to convert interlaced frames to progressive for display on your system.	인터레이스 프레임을 프로그레시브 방식으로 변환하여 표시할 때 사용할 알고리즘을 결정합니다.	new
+FullscreenUI	Crop Mode	자르기 모드	
+FullscreenUI	Determines how much of the area typically not visible on a consumer TV set to crop/hide.	일반적으로 소비자 TV 세트에서 보이지 않는 영역을 얼마나 잘라내거나 숨길지 결정합니다.	
+FullscreenUI	Determines the position on the screen when black borders must be added.	화면에 검은색 외곽선을 추가할 때 표시 위치를 결정합니다.	
+FullscreenUI	Position	위치	
+FullscreenUI	Downsampling	다운샘플링	
+FullscreenUI	Downsamples the rendered image prior to displaying it. Can improve overall image quality in mixed 2D/3D games.	렌더링된 이미지를 표시하기 전에 다운샘플링합니다. 2D/3D 혼합 게임에서 전반적인 이미지 품질을 개선할 수 있습니다.	
+FullscreenUI	Downsampling Display Scale	다운샘플링 디스플레이 스케일	
+FullscreenUI	Selects the resolution scale that will be applied to the final image. 1x will downsample to the original console resolution.	최종 이미지에 적용할 해상도 배율을 선택합니다. 1배를 선택하면 원래 콘솔 해상도로 다운샘플링됩니다.	
+FullscreenUI	Scaling	크기 조정	
+FullscreenUI	Determines how the emulated console's output is upscaled or downscaled to your monitor's resolution.	에뮬레이트된 콘솔의 출력을 모니터 해상도에 맞게 업스케일링 또는 다운스케일링하는 방법을 결정합니다.	
+FullscreenUI	Screenshot Size	스크린샷 크기	new
+FullscreenUI	Determines the size of screenshots created by DuckStation.	DuckStation에서 만드는 스크린샷의 크기를 결정합니다.	new
+FullscreenUI	Screenshot Format	스크린샷 형식	new
+FullscreenUI	Determines the format that screenshots will be saved/compressed with.	스크린샷을 저장/압축할 형식을 결정합니다.	new
+FullscreenUI	Screenshot Quality	스크린샷 품질	new
+FullscreenUI	Selects the quality at which screenshots will be compressed.	스크린샷을 압축할 품질을 선택합니다.	new
+FullscreenUI	Enhancements	강화	
+FullscreenUI	Scaled Dithering	스케일 디더링	
+FullscreenUI	Scales the dithering pattern with the internal rendering resolution, making it less noticeable. Usually safe to enable.	내부 렌더링 해상도에 따라 디더링 패턴의 크기를 조정하여 눈에 띄지 않게 만듭니다. 일반적으로 활성화하는 것이 안전합니다.	
+FullscreenUI	Disable Interlacing	인터레이스 비활성화	
+FullscreenUI	Disables interlaced rendering and display in the GPU. Some games can render in 480p this way, but others will break.	GPU에서 인터레이스 렌더링 및 디스플레이를 비활성화합니다. 일부 게임은 이 방식으로 480p로 렌더링할 수 있지만 다른 게임은 중단됩니다.	
+FullscreenUI	Force NTSC Timings	NTSC 타이밍 강제 적용	
+FullscreenUI	Forces PAL games to run at NTSC timings, i.e. 60hz. Some PAL games will run at their "normal" speeds, while others will break.	PAL 게임을 NTSC 타이밍, 즉 60hz로 실행하도록 강제합니다. 일부 PAL 게임은 "정상" 속도로 실행되지만 다른 게임은 중단됩니다.	
+FullscreenUI	Force 4:3 For 24-Bit Display	24비트 디스플레이의 경우, 4:3 강제 적용	
+FullscreenUI	Switches back to 4:3 display aspect ratio when displaying 24-bit content, usually FMVs.	24비트 콘텐츠(일반적으로 FMV)를 표시할 때 4:3 디스플레이 화면비로 다시 전환합니다.	
+FullscreenUI	Chroma Smoothing For 24-Bit Display	24비트 디스플레이용 채도 평탄화	
+FullscreenUI	Smooths out blockyness between colour transitions in 24-bit content, usually FMVs. Only applies to the hardware renderers.	24비트 콘텐츠(일반적으로 FMV)에서 색상 전환 사이의 뭉개짐을 부드럽게 처리합니다. 하드웨어 렌더러에만 적용됩니다.	
+FullscreenUI	PGXP (Precision Geometry Transform Pipeline)	PGXP(정밀 기하학 트랜스폼 파이프라인)	
+FullscreenUI	Perspective Correct Textures	원근감 보정 텍스처	
+FullscreenUI	Uses perspective-correct interpolation for texture coordinates, straightening out warped textures.	텍스처 좌표에 원근 보간 보간을 사용하여 뒤틀린 텍스처를 바로잡습니다.	
+FullscreenUI	Perspective Correct Colors	원근감 보정 색상	
+FullscreenUI	Uses perspective-correct interpolation for colors, which can improve visuals in some games.	색상에 원근 보간 보간을 사용하여 일부 게임에서 시각적 효과를 개선할 수 있습니다.	
+FullscreenUI	Culling Correction	컬링 보정	
+FullscreenUI	Increases the precision of polygon culling, reducing the number of holes in geometry.	폴리곤 컬링의 정밀도를 높여 기하학적 구조의 구멍 수를 줄입니다.	
+FullscreenUI	Preserve Projection Precision	투영 정밀도 유지	
+FullscreenUI	Adds additional precision to PGXP data post-projection. May improve visuals in some games.	PGXP 데이터 포스트 프로젝션에 정밀도를 더합니다. 일부 게임에서 비주얼을 개선할 수 있습니다.	
+FullscreenUI	Depth Buffer	깊이 버퍼	
+FullscreenUI	Reduces polygon Z-fighting through depth testing. Low compatibility with games.	깊이 테스트를 통해 폴리곤 Z-파이팅을 줄입니다. 게임 호환성이 떨어집니다.	
+FullscreenUI	CPU Mode	CPU 모드	
+FullscreenUI	Uses PGXP for all instructions, not just memory operations.	메모리 연산뿐만 아니라 모든 명령에 PGXP를 사용합니다.	
+FullscreenUI	Texture Replacements	텍스처 대체	
+FullscreenUI	Enable VRAM Write Texture Replacement	VRAM 쓰기 텍스처 대체 활성화	
+FullscreenUI	Enables the replacement of background textures in supported games.	지원되는 게임에서 배경 텍스처를 교체할 수 있습니다.	
+FullscreenUI	Preload Replacement Textures	미리 불러오기 대체 텍스처	
+FullscreenUI	Loads all replacement texture to RAM, reducing stuttering at runtime.	모든 대체 텍스처를 RAM에 불러와 런타임 시, 끊김 현상을 줄입니다.	
+FullscreenUI	Controls	컨트롤러	
+FullscreenUI	Enable Post Processing	후처리 활성화	
+FullscreenUI	If not enabled, the current post processing chain will be ignored.	활성화하지 않으면 현재 후처리 체인이 무시됩니다.	
+FullscreenUI	Reload Shaders	셰이더 다시 불러오기	
+FullscreenUI	Reloads the shaders from disk, applying any changes.	디스크에서 셰이더를 불러와 변경 사항을 적용합니다.	
+FullscreenUI	Post-processing shaders reloaded.	후처리 셰이더를 다시 불러왔습니다.	
+FullscreenUI	Operations	작업	
+FullscreenUI	Add Shader	셰이더 추가	
+FullscreenUI	Adds a new shader to the chain.	체인에 새 셰이더를 추가합니다.	
+FullscreenUI	Shader {} added as stage {}.	셰이더 {}을(를) 스테이지 {}(으)로 추가했습니다.	
+FullscreenUI	Failed to load shader {}. It may be invalid.\nError was:	셰이더 {}을(를) 불러오지 못했습니다. 유효하지 않을 수 있습니다.\n오류 발생 :	
+FullscreenUI	Clear Shaders	셰이더 지우기	
+FullscreenUI	Clears a shader from the chain.	체인에서 셰이더를 지웁니다.	
+FullscreenUI	Are you sure you want to clear the current post-processing chain? All configuration will be lost.	현재 후처리 체인을 지우시겠습니까? 모든 구성이 손실됩니다.	
+FullscreenUI	Post-processing chain cleared.	후처리 체인이 지워졌습니다.	
+FullscreenUI	Stage {}: {}	스테이지 {} : {}	
+FullscreenUI	Remove From Chain	체인에서 제거	
+FullscreenUI	Removes this shader from the chain.	체인에서 이 셰이더를 제거합니다.	
+FullscreenUI	Move Up	위로	
+FullscreenUI	Moves this shader higher in the chain, applying it earlier.	이 셰이더를 체인에서 더 위로 이동하여 더 일찍 적용합니다.	
+FullscreenUI	Move Down	아래로	
+FullscreenUI	Moves this shader lower in the chain, applying it later.	이 셰이더를 체인에서 아래로 이동하여 나중에 적용합니다.	
+FullscreenUI	Default: Enabled	기본값 : 활성화	
+FullscreenUI	Default: Disabled	기본값 : 비활성화	
+FullscreenUI	Value: {} | Default: {} | Minimum: {} | Maximum: {}	값 : {} | 기본값 : {} | 최소값 : {} | 최대값 : {}	
+FullscreenUI	Removed stage {} ({}).	스테이지 {}({})을 제거했습니다.	
+FullscreenUI	Audio Control	음향 제어	
+FullscreenUI	Output Volume	출력 음량	
+FullscreenUI	Controls the volume of the audio played on the host.	호스트에서 재생되는 음향의 볼륨을 제어합니다.	
+FullscreenUI	Fast Forward Volume	빨리 감기 음량	
+FullscreenUI	Controls the volume of the audio played on the host when fast forwarding.	빨리 감기 시, 호스트에서 재생되는 음향의 음량을 제어합니다.	
+FullscreenUI	Mute All Sound	모든 음 소거	
+FullscreenUI	Prevents the emulator from producing any audible sound.	에뮬레이터에서 가청음을 생성하지 않도록 합니다.	
+FullscreenUI	Mute CD Audio	CD 음 소거	
+FullscreenUI	Forcibly mutes both CD-DA and XA audio from the CD-ROM. Can be used to disable background music in some games.	CD-ROM에서 CD-DA 및 XA 음향을 모두 강제 음 소거합니다. 일부 게임에서 배경 음악을 비활성화하는데 사용할 수 있습니다.	
+FullscreenUI	Backend Settings	후단부 설정	
+FullscreenUI	Audio Backend	음향 후단부	
+FullscreenUI	The audio backend determines how frames produced by the emulator are submitted to the host.	음향 후단부는 에뮬레이터에서 생성된 프레임이 호스트에 전송되는 방식을 결정합니다.	
+FullscreenUI	Stretch Mode	스트레치 모드	
+FullscreenUI	Determines quality of audio when not running at 100% speed.	100% 속도로 실행되지 않을 때의 음향 품질을 결정합니다.	
+FullscreenUI	Buffer Size	버퍼 크기	
+FullscreenUI	Determines the amount of audio buffered before being pulled by the host API.	호스트 API가 가져오기 전에 버퍼링되는 오디오의 양을 결정합니다.	
+FullscreenUI	Minimal Output Latency	출력 지연 시간 최소화	
+FullscreenUI	When enabled, the minimum supported output latency will be used for the host API.	활성화하면 호스트 API에 지원되는 최소 출력 지연 시간이 적용됩니다.	
+FullscreenUI	Output Latency	출력 대기 시간	
+FullscreenUI	Determines how much latency there is between the audio being picked up by the host API, and played through speakers.	호스트 API가 수신하는 음향과 스피커를 통해 재생되는 음향 사이에 얼마나 많은 지연 시간이 있는지 결정합니다.	
+FullscreenUI	RAIntegration is being used instead of the built-in achievements implementation.	기본 제공 업적 구현 대신 RAIntegration이 사용되고 있습니다.	
+FullscreenUI	Enable Achievements	도전 과제 활성화	
+FullscreenUI	When enabled and logged in, DuckStation will scan for achievements on startup.	이 기능을 활성화하고 로그인하면 DuckStation이 시작 시, 도전 과제를 검색합니다.	
+FullscreenUI	Hardcore Mode	하드코어 모드	
+FullscreenUI	"Challenge" mode for achievements, including leaderboard tracking. Disables save state, cheats, and slowdown functions.	순위표 추적을 포함한 도전 과제를 위한 "도전" 모드. 저장 상태, 치트, 속도 저하 기능 비활성화.	
+FullscreenUI	Hardcore mode will be enabled on next game restart.	다음 게임 다시 시작 시, 하드코어 모드가 활성화됩니다.	
+FullscreenUI	Achievement Notifications	도전 과제 알림	
+FullscreenUI	Displays popup messages on events such as achievement unlocks and leaderboard submissions.	도전 과제 봉인 해제 및 순위표 제출과 같은 이벤트에 대한 팝업 메시지를 표시합니다.	
+FullscreenUI	Leaderboard Notifications	순위표 알림	
+FullscreenUI	Displays popup messages when starting, submitting, or failing a leaderboard challenge.	순위표 도전을 시작, 제출 또는 실패할 때 팝업 메시지를 표시합니다.	
+FullscreenUI	Sound Effects	음향 효과	
+FullscreenUI	Plays sound effects for events such as achievement unlocks and leaderboard submissions.	도전 과제 봉인 해제 및 순위표 제출과 같은 이벤트에서 음향 효과를 재생합니다.	
+FullscreenUI	Enable In-Game Overlays	게임 내 오버레이 활성화	
+FullscreenUI	Shows icons in the lower-right corner of the screen when a challenge/primed achievement is active.	도전 과제/프라임 도전 과제가 활성화되어 있으면 화면 오른쪽 하단에 아이콘이 표시됩니다.	
+FullscreenUI	Encore Mode	앙코르 모드	
+FullscreenUI	When enabled, each session will behave as if no achievements have been unlocked.	활성화하면 각 세션은 잠금 해제된 도전 과제가 없는 것처럼 작동합니다.	
+FullscreenUI	Spectator Mode	관중 모드	
+FullscreenUI	When enabled, DuckStation will assume all achievements are locked and not send any unlock notifications to the server.	활성화하면 DuckStation은 모든 도전 과제가 잠긴 것으로 간주하고 봉인 해제 알림을 서버로 보내지 않습니다.	
+FullscreenUI	Test Unofficial Achievements	비공식 도전 과제 테스트	
+FullscreenUI	When enabled, DuckStation will list achievements from unofficial sets. These achievements are not tracked by RetroAchievements.	이 옵션을 활성화하면 DuckStation은 비공식 세트의 도전 과제를 나열합니다. 이러한 도전 과제는 레트로어치브먼트에서 추적되지 않습니다.	
+FullscreenUI	Account	계정	
+FullscreenUI	Username: {}	사용자 이름 : {}	
+FullscreenUI	{:%Y-%m-%d %H:%M:%S}		
+FullscreenUI	Login token generated on {}	{}에 로그인 토큰이 생성되었습니다.	
+FullscreenUI	Logout	로그아웃	
+FullscreenUI	Logs out of RetroAchievements.	레트로어치브먼트에서 로그아웃합니다.	
+FullscreenUI	Not Logged In	로그인하지 않음	
+FullscreenUI	Login	로그인	
+FullscreenUI	Logs in to RetroAchievements.	레트로어치브먼트에 로그인합니다.	
+FullscreenUI	Current Game	현재 게임	
+FullscreenUI	Game: {} ({})	게임 : {}({})	
+FullscreenUI	Rich presence inactive or unsupported.	비활성 상태이거나 지원되지 않는 활동 상태입니다.	
+FullscreenUI	Game not loaded or no RetroAchievements available.	게임을 불러오지 않았거나 레트로어치브먼트를 사용할 수 없습니다.	
+FullscreenUI	Logging Settings	로그 설정	
+FullscreenUI	Log Level	로그 레벨	
+FullscreenUI	Sets the verbosity of messages logged. Higher levels will log more messages.	기록되는 메시지의 상세도를 설정합니다. 수준이 높을수록 더 많은 메시지가 기록됩니다.	
+FullscreenUI	Log To System Console	시스템 콘솔에 기록	
+FullscreenUI	Logs messages to the console window.	콘솔 창에 메시지를 기록합니다.	
+FullscreenUI	Logging	로그 기록	
+FullscreenUI	Log To Debug Console	디버그 콘솔에 기록	
+FullscreenUI	Logs messages to the debug console where supported.	지원되는 경우, 디버그 콘솔에 메시지를 기록합니다.	
+FullscreenUI	Log To File	파일에 기록	
+FullscreenUI	Logs messages to duckstation.log in the user directory.	사용자 디렉터리의 duckstation.log에 로그를 기록합니다.	
+FullscreenUI	Debugging Settings	디버그 설정	
+FullscreenUI	Use Debug GPU Device	디버그 GPU 장치 사용	
+FullscreenUI	Enable debugging when supported by the host's renderer API. Only for developer use.	호스트의 렌더러 API에서 지원하는 경우 디버깅을 활성화합니다. 개발자 전용입니다.	
+FullscreenUI	Increase Timer Resolution	타이머 정확도 향상	
+FullscreenUI	Enables more precise frame pacing at the cost of battery life.	배터리 수명을 희생하면서 프레임 페이싱을 더욱 정밀하게 조정할 수 있습니다.	
+FullscreenUI	Allow Booting Without SBI File	SBI 파일 없이 부팅 허용	
+FullscreenUI	Allows loading protected games without subchannel information.	하위 채널 정보 없이 보호된 게임을 불러올 수 있습니다.	
+FullscreenUI	Create Save State Backups	상태 저장 백업 생성	
+FullscreenUI	Renames existing save states when saving to a backup file.	백업 파일에 저장할 때 기존 저장 상태의 이름을 변경합니다.	
+FullscreenUI	Load Devices From Save States	상태 저장에서 장치 불러오기	
+FullscreenUI	When enabled, memory cards and controllers will be overwritten when save states are loaded.	이 기능을 활성화하면 저장 상태를 불러올 때 메모리 카드와 컨트롤러를 덮어씁니다.	
+FullscreenUI	Display Settings	디스플레이 설정	
+FullscreenUI	Show Status Indicators	상태 표시기 표시	
+FullscreenUI	Shows persistent icons when turbo is active or when paused.	터보가 활성화되어 있거나 일시 중지되었을 때 영구 아이콘을 표시합니다.	
+FullscreenUI	Show Enhancement Settings	향상 설정 표시	
+FullscreenUI	Shows enhancement settings in the bottom-right corner of the screen.	화면 오른쪽 하단에 향상 설정을 표시합니다.	
+FullscreenUI	Display FPS Limit	디스플레이 FPS 제한	
+FullscreenUI	Limits how many frames are displayed to the screen. These frames are still rendered.	화면에 표시되는 프레임 수를 제한합니다. 이 프레임은 여전히 렌더링됩니다.	
+FullscreenUI	Stretch Display Vertically	세로로 화면 늘이기	
+FullscreenUI	Stretches the display to match the aspect ratio by multiplying vertically instead of horizontally.	가로 대신 세로 배율만 적용하여 종횡비에 맞춰 디스플레이를 늘립니다.	
+FullscreenUI	Wireframe Rendering	와이어프레임 렌더링	
+FullscreenUI	Overlays or replaces normal triangle drawing with a wireframe/line view.	일반 삼각형 도면을 와이어프레임/선 보기로 오버레이하거나 대체합니다.	
+FullscreenUI	PGXP Settings	PGXP 설정	
+FullscreenUI	Enable PGXP Vertex Cache	PGXP 버텍스 캐시 활성화	
+FullscreenUI	Uses screen positions to resolve PGXP data. May improve visuals in some games.	화면 위치를 사용하여 PGXP 데이터를 해결합니다. 일부 게임에서 비주얼을 개선할 수 있습니다.	
+FullscreenUI	PGXP Geometry Tolerance	PGXP 기하학 허용 오차	
+FullscreenUI	Sets a threshold for discarding precise values when exceeded. May help with glitches in some games.	임계값을 초과하면 정확한 값을 삭제하는 임계값을 설정합니다. 일부 게임에서 글리치를 해결하는 데 도움이 될 수 있습니다.	
+FullscreenUI	PGXP Depth Clear Threshold	PGXP 깊이 클리어 임계값	
+FullscreenUI	Sets a threshold for discarding the emulated depth buffer. May help in some games.	에뮬레이트된 뎁스 버퍼를 폐기하는 임계값을 설정합니다. 일부 게임에서 도움이 될 수 있습니다.	
+FullscreenUI	Texture Dumping	텍스처 덤핑	
+FullscreenUI	Dump Replaceable VRAM Writes	교체 가능한 VRAM 쓰기 덤프	
+FullscreenUI	Writes textures which can be replaced to the dump directory.	대체할 수 있는 텍스처를 덤프 디렉터리에 기록합니다.	
+FullscreenUI	Set VRAM Write Dump Alpha Channel	VRAM 쓰기 덤프 알파 채널 설정	
+FullscreenUI	Clears the mask/transparency bit in VRAM write dumps.	VRAM 쓰기 덤프에서 마스크/투명도 비트를 지웁니다.	
+FullscreenUI	Simulates the CPU's instruction cache in the recompiler. Can help with games running too fast.	리컴파일러에서 CPU의 명령어 캐시를 시뮬레이션합니다. 게임이 너무 빠르게 실행될 때 도움이 될 수 있습니다.	
+FullscreenUI	Enable Recompiler Memory Exceptions	리컴파일러 메모리 예외 활성화	
+FullscreenUI	Enables alignment and bus exceptions. Not needed for any known games.	정렬 및 버스 예외를 활성화합니다. 알려진 게임에는 필요하지 않습니다.	
+FullscreenUI	Enable Recompiler Block Linking	리컴파일러 블록 연결 활성화	
+FullscreenUI	Performance enhancement - jumps directly between blocks instead of returning to the dispatcher.	성능 향상 - 디스패처로 돌아가지 않고 블록 사이를 직접 이동합니다.	
+FullscreenUI	Recompiler Fast Memory Access	고속 메모리 액세스 리컴파일러	
+FullscreenUI	Avoids calls to C++ code, significantly speeding up the recompiler.	C++ 코드 호출을 방지하여 리컴파일러의 속도가 크게 향상됩니다.	
+FullscreenUI	Enable Region Check	지역 코드 검사 활성화	
+FullscreenUI	Simulates the region check present in original, unmodified consoles.	수정되지 않은 원본 콘솔에 존재하는 지역 검사를 시뮬레이션합니다.	
+FullscreenUI	Session: {}	세션 : {}	
+FullscreenUI	All Time: {}	총 시간 : {}	
+FullscreenUI	Resume Game	게임 재개	
+FullscreenUI	Toggle Fast Forward	빨리 감기 전환	
+FullscreenUI	Load State	상태 불러오기	
+FullscreenUI	Save State	상태 저장	
+FullscreenUI	Toggle Analog	아날로그 전환	
+FullscreenUI	Game Properties	게임 속성	
+FullscreenUI	Achievements	도전 과제	
+FullscreenUI	Save Screenshot	스크린샷 저장	
+FullscreenUI	Change Disc	디스크 교체	
+FullscreenUI	Close Game	게임 닫기	
+FullscreenUI	Exit Without Saving	저장하지 않고 종료	
+FullscreenUI	Back To Pause Menu	일시 정지 메뉴로 돌아가기	
+FullscreenUI	Reset System	시스템 초기화	
+FullscreenUI	Exit And Save State	상태 저장 및 종료	
+FullscreenUI	Leaderboards	순위표	
+FullscreenUI	Return To Game	게임으로 돌아가기	new
+FullscreenUI	Global Slot {0}##global_slot_{0}	전역 슬롯 {0}##global_slot_{0}	
+FullscreenUI	Game Slot {0}##game_slot_{0}	게임 슬롯 {0}##game_slot_{0}	
+FullscreenUI	Quick Save	빠른 저장	
+FullscreenUI	No save present in this slot.	이 슬롯에는 저장된 것이 없습니다.	
+FullscreenUI	Global Slot {0} - {1}##global_slot_{0}	전역 슬롯 {0} - {1}##global_slot_{0}	
+FullscreenUI	Game Quick Save	게임 빠른 저장	
+FullscreenUI	Saved {:%c}	{:%c} 저장	
+FullscreenUI	Undo Load State	상태 불러오기 취소	
+FullscreenUI	Restores the state of the system prior to the last state loaded.	마지막으로 불러온 상태 이전의 시스템 상태를 복원합니다.	
+FullscreenUI	No save states found.	상태 저장을 찾을 수 없습니다.	
+FullscreenUI	Delete Save	저장 삭제	
+FullscreenUI	{} does not exist.	{}이(가) 존재하지 않습니다.	
+FullscreenUI	{} deleted.	{}이(가) 삭제되었습니다.	
+FullscreenUI	Failed to delete {}.	{}을(를) 삭제하지 못했습니다.	
+FullscreenUI	Close Menu	메뉴 닫기	
+FullscreenUI	Select State	상태 선택	new
+FullscreenUI	Delete State	상태 삭제	
+FullscreenUI	Load Resume State	상태 재개 불러오기	
+FullscreenUI	A resume save state created at %s was found.\n\nDo you want to load this save and continue?	%s에서 만든 재개 상태 저장을 찾았습니다.\n\n이 저장을 불러와서 계속하시겠습니까?	
+FullscreenUI	Clean Boot	클린 부팅	
+FullscreenUI	Failed to delete save state.	상태 저장을 삭제하지 못했습니다.	
+FullscreenUI	Game Grid	게임 그리드	
+FullscreenUI	Select Game	게임 선택	new
+FullscreenUI	Change View	보기 변경	new
+FullscreenUI	Launch Options	실행 옵션	new
+FullscreenUI	Region: 	지역 코드 :	
+FullscreenUI	Genre: %s	장르 : %s	
+FullscreenUI	Release Date: %s	공개일 : %s	
+FullscreenUI	Compatibility: 	호환성 : 	
+FullscreenUI	Time Played: %s	플레이 시간 : %s	
+FullscreenUI	Last Played: %s	마지막 플레이 : %s	
+FullscreenUI	File Size: %.2f MB	파일 크기 : %.2f MB	
+FullscreenUI	Unknown File Size	알 수 없는 파일 크기	
+FullscreenUI	Uncompressed Size: %.2f MB	압축되지 않은 크기 : %.2fMB	
+FullscreenUI	No Game Selected	선택한 게임 없음	
+FullscreenUI	Open Containing Directory	파일이 있는 디렉터리 열기	new
+FullscreenUI	Default Boot	기본 부팅	
+FullscreenUI	Fast Boot	고속 부팅	
+FullscreenUI	Slow Boot	저속 부팅	
+FullscreenUI	Reset Play Time	플레이 시간 초기화	
+FullscreenUI	Game List Settings	게임 목록 설정	
+FullscreenUI	Search Directories	디렉터리 찾기	
+FullscreenUI	Add Search Directory	검색 디렉터리 추가	
+FullscreenUI	Adds a new directory to the game search list.	게임 검색 목록에 새 디렉터리를 추가합니다.	
+FullscreenUI	Not Scanning Subdirectories	하위 디렉터리 검색 안 함	
+FullscreenUI	Scanning Subdirectories	하위 디렉터리 검색	
+FullscreenUI	Open in File Browser	파일 탐색기에서 열기	
+FullscreenUI	Disable Subdirectory Scanning	하위 디렉터리 검색 비활성화	
+FullscreenUI	Enable Subdirectory Scanning	하위 디렉터리 검색 활성화	
+FullscreenUI	Remove From List	목록에서 제거	
+FullscreenUI	List Settings	목록 설정	new
+FullscreenUI	File Title	파일 이름	
+FullscreenUI	File Size	파일 크기	
+FullscreenUI	Last Played	마지막 플레이	
+FullscreenUI	Time Played	플레이 시간	
+FullscreenUI	Uncompressed Size	압축되지 않은 크기	
+FullscreenUI	Default View	기본값 : 표시	
+FullscreenUI	Selects the view that the game list will open to.	게임 목록이 열릴 보기를 선택합니다.	
+FullscreenUI	Sort By	정렬 기준	
+FullscreenUI	Determines that field that the game list will be sorted by.	게임 목록이 정렬될 필드를 결정합니다.	
+FullscreenUI	Sort Reversed	역순 정렬	
+FullscreenUI	Reverses the game list sort order from the default (usually ascending to descending).	게임 목록 정렬 순서를 기본값(보통 오름차순에서 내림차순)에서 반전시킵니다.	
+FullscreenUI	Cover Settings	표지 설정	
+FullscreenUI	Covers Directory	표지 디렉터리	
+FullscreenUI	Download Covers	표지 내려받기	
+FullscreenUI	Downloads covers from a user-specified URL template.	사용자 지정 URL 템플릿에서 표지를 내려받기합니다.	
+FullscreenUI	Scan For New Games	새로운 게임 찾기	
+FullscreenUI	Identifies any new files added to the game directories.	게임 디렉터리에 추가된 새 파일을 식별합니다.	
+FullscreenUI	Rescan All Games	모든 게임 다시 검색	
+FullscreenUI	Forces a full rescan of all games previously identified.	이전에 식별된 모든 게임을 강제로 다시 검색합니다.	
+FullscreenUI	Failed to copy text to clipboard.	텍스트를 클립보드에 저장하지 못했습니다.	
+FullscreenUI	About DuckStation	DuckStation 정보	
+FullscreenUI	DuckStation is a free and open-source simulator/emulator of the Sony PlayStation(TM) console, focusing on playability, speed, and long-term maintainability.	DuckStation은 플레이 가능성, 속도, 장기적인 유지 보수성에 중점을 둔 소니 PlayStation(TM) 콘솔의 무료 오픈 소스 시뮬레이터/에뮬레이터입니다.	
+FullscreenUI	Duck icon by icons8 (https://icons8.com/icon/74847/platforms.undefined.short-title)	Duck 아이콘 : icons8 (https://icons8.com/icon/74847/platforms.undefined.short-title)	
+FullscreenUI	"PlayStation" and "PSX" are registered trademarks of Sony Interactive Entertainment Europe Limited. This software is not affiliated in any way with Sony Interactive Entertainment.	"PlayStation" 및 "PSX"는 Sony Interactive Entertainment Europe Limited의 등록 상표입니다. 이 소프트웨어는 소니 인터랙티브 엔터테인먼트와 어떠한 방식으로도 제휴 관계가 없습니다.	
+FullscreenUI	GitHub Repository	GitHub 저장소	
+FullscreenUI	Discord Server	디스코드 서버	
+FullscreenUI	Contributor List	기여자 목록	new
+FullscreenUI	Close	닫기	
+FullscreenUI	Achievements are not enabled.	도전 과제가 활성화되어 있지 않습니다.	
+FullscreenUI	This game has no achievements.	이 게임에는 도전 과제가 없습니다.	fix
+FullscreenUI	Leaderboards are not enabled.	순위표가 활성화되어 있지 않습니다.	
+FullscreenUI	This game has no leaderboards.	이 게임에는 순위표가 없습니다.	
+OSDMessage	Analog mode forcing is disabled by game settings. Controller will start in digital mode.	게임 설정에서 아날로그 모드 강제 실행을 비활성화할 수 있습니다. 컨트롤러가 디지털 모드로 시작됩니다.	
+OSDMessage	CD image preloading not available for multi-disc image '%s'	다중 디스크 이미지 '%s'에 CD 이미지를 미리 불러오기 불가	
+OSDMessage	Precaching CD image failed, it may be unreliable.	CD 이미지 프리캐싱에 실패하여 불안정할 수 있습니다.	
+OSDMessage	CPU interpreter forced by compatibility settings.	호환성 설정에 의해 강제로 CPU 인터프리터가 실행됩니다.	
+OSDMessage	Software renderer forced by compatibility settings.	호환성 설정에 의해 소프트웨어 렌더링이 강제로 실행됩니다.	
+OSDMessage	Using software renderer for readbacks based on compatibility settings.	호환성 설정에 따른 다시 읽기를 위해 소프트웨어 렌더러를 사용합니다.	
+OSDMessage	Interlacing forced by compatibility settings.	호환성 설정에 의해 강제로 인터레이스됩니다.	
+OSDMessage	True color disabled by compatibility settings.	호환성 설정에 의해 트루 컬러가 비활성화됩니다.	
+OSDMessage	Upscaling disabled by compatibility settings.	호환성 설정에 따라 업스케일링이 비활성화됩니다.	
+OSDMessage	Texture filtering disabled by compatibility settings.	호환성 설정에 의해 텍스처 필터링이 비활성화되었습니다.	
+OSDMessage	Scaled dithering disabled by compatibility settings.	호환성 설정에 의해 스케일 디더링이 비활성화됩니다.	
+OSDMessage	Widescreen rendering disabled by compatibility settings.	호환성 설정으로 인해 와이드스크린 렌더링이 비활성화되었습니다.	
+OSDMessage	Forcing NTSC Timings disallowed by compatibility settings.	호환성 설정에서 허용하지 않는 NTSC 타이밍을 강제로 적용합니다.	
+OSDMessage	PGXP geometry correction disabled by compatibility settings.	호환성 설정에 의해 PGXP 기하학 보정이 비활성화되었습니다.	
+OSDMessage	PGXP culling disabled by compatibility settings.	호환성 설정에 의해 PGXP 컬링이 비활성화되었습니다.	
+OSDMessage	PGXP perspective corrected textures disabled by compatibility settings.	호환성 설정에 의해 PGXP 원근 보정 텍스처가 비활성화되었습니다.	
+OSDMessage	PGXP perspective corrected colors disabled by compatibility settings.	호환성 설정에 의해 PGXP 원근 보정 색상이 비활성화되었습니다.	
+OSDMessage	PGXP projection precision preservation disabled by compatibility settings.	호환성 설정에 의해 PGXP 투영 정밀도 보존이 비활성화됩니다.	new
+OSDMessage	PGXP vertex cache forced by compatibility settings.	호환성 설정에 의해 강제로 PGXP 버텍스 캐시가 적용됩니다.	
+OSDMessage	PGXP CPU mode forced by compatibility settings.	호환성 설정에 의해 강제되는 PGXP CPU 모드입니다.	
+OSDMessage	PGXP CPU mode is enabled, but it is not required for this game. This may cause rendering errors.	PGXP CPU 모드가 활성화되어 있지만 이 게임에는 필요하지 않습니다. 렌더링 오류가 발생할 수 있습니다.	new
+OSDMessage	PGXP Depth Buffer disabled by compatibility settings.	호환성 설정에 의해 PGXP 심도 버퍼가 비활성화되었습니다.	
+OSDMessage	Controller in port {0} ({1}) is not supported for {2}.\nSupported controllers: {3}\nPlease configure a supported controller from the list above.	포트 {0}({1})의 컨트롤러는 {2}에 대해 지원되지 않습니다.\n지원되는 컨트롤러 : {3}\n위 목록에서 지원되는 컨트롤러를 구성하세요.	
+OSDMessage	Cannot load state for game without serial.	일련번호가 없는 게임의 상태를 불러올 수 없습니다.	
+OSDMessage	No save state found in slot {}.	슬롯 {}에 상태 저장을 찾을 수 없습니다.	
+OSDMessage	Failed to load state from slot {0}:\n{1}	슬롯 {0}에서 상태를 불러오지 못했습니다 :\n{1}	new
+OSDMessage	Cannot save state for game without serial.	일련번호가 없는 게임의 상태를 저장할 수 없습니다.	
+OSDMessage	Failed to save state to slot {0}:\n{1}	슬롯 {0}에 상태를 저장하지 못했습니다 :\n{1}	new
+OSDMessage	CPU clock speed control enabled (%u%% / %.3f MHz).	CPU 클럭 속도 제어가 활성화되었습니다(%u%% / %.3f MHz).	
+OSDMessage	CPU clock speed control disabled (%.3f MHz).	CPU 클럭 속도 제어가 비활성화되었습니다(%.3f MHz).	
+OSDMessage	Emulation speed set to %u%%.	에뮬레이션 속도를 %u%%로 설정했습니다.	
+OSDMessage	PGXP is now enabled.	이제 PGXP가 활성화되었습니다.	
+OSDMessage	PGXP is now disabled.	이제 PGXP가 비활성화되었습니다.	
+OSDMessage	Texture replacements reloaded.	텍스처 대체를 다시 불러왔습니다.	
+OSDMessage	PGXP Depth Buffer is now enabled.	이제 PGXP 깊이 버퍼가 활성화되었습니다.	
+OSDMessage	PGXP Depth Buffer is now disabled.	PGXP 깊이 버퍼가 비활성화되었습니다.	
+OSDMessage	PGXP CPU mode is now enabled.	이제 PGXP CPU 모드가 활성화됩니다.	
+OSDMessage	PGXP CPU mode is now disabled.	이제 PGXP CPU 모드가 비활성화됩니다.	
+OSDMessage	Volume: Muted	음량 : 음 소거	
+OSDMessage	Volume: {}%	음량 : {}%	
+OSDMessage	CD Audio Muted.	CD 음향이 소거되었습니다.	
+OSDMessage	CD Audio Unmuted.	CD 음향 소거가 해제되었습니다.	
+OSDMessage	Memory card '{}' could not be read, formatting.	메모리 카드 '{}'을(를) 읽을 수 없어 포맷합니다.	new
+OSDMessage	Failed to save memory card to '{}'.	'{}'에 메모리 카드를 저장하지 못했습니다.	
+OSDMessage	Saved memory card to '{}'.	메모리 카드를 '{}'에 저장했습니다.	
+OSDMessage	Save state contains controller type %s in port %u, but %s is used. Switching.	상태 저장 파일에 컨트롤러 유형 %s(포트 %u)이(가) 포함되어 있지만 %s이(가) 사용 중입니다. 전환합니다.	fix
+OSDMessage	Ignoring mismatched controller type %s in port %u.	일치하지 않는 컨트롤러 유형 %s(포트 %u)을(를) 무시합니다.	fix
+OSDMessage	Memory card {} present in save state but not in system. Creating temporary card.	메모리 카드 {}이(가) 상태 저장 파일에는 있지만 시스템에는 없습니다. 임시 카드를 만듭니다.	new
+OSDMessage	Memory card {} from save state does match current card data. Simulating replugging.	상태 저장 파일의 메모리 카드 {}이(가) 현재 카드 데이터와 일치하지 않습니다. 카드를 다시 꽂은 것처럼 처리합니다.	new
+OSDMessage	Memory card {} present in save state but not in system. Ignoring card.	메모리 카드 {}이(가) 상태 저장 파일에는 있지만 시스템에는 없습니다. 카드를 무시합니다.	new
+OSDMessage	Memory card {} present in system but not in save state. Removing card.	메모리 카드 {}이(가) 시스템에는 있지만 상태 저장 파일에는 없습니다. 카드를 제거합니다.	new
+OSDMessage	Memory card {} present in system but not in save state. Replugging card.	메모리 카드 {}이(가) 시스템에는 있지만 상태 저장 파일에는 없습니다. 카드를 다시 꽂습니다.	new
+OSDMessage	PGXP is incompatible with the software renderer, disabling PGXP.	PGXP는 소프트웨어 렌더러와 호환되지 않으므로 PGXP를 비활성화합니다.	
+OSDMessage	Rewind is not supported on 32-bit ARM for Android.	Android용 32비트 ARM에서는 되감기가 지원되지 않습니다.	
+OSDMessage	Runahead is not supported on 32-bit ARM for Android.	선행 실행은 Android용 32비트 ARM에서는 지원되지 않습니다.	
+OSDMessage	Rewind is disabled because runahead is enabled.	선행 실행이 활성화되어 되감기가 비활성화되었습니다. 선행 실행을 사용하면 시스템 요구 사항이 크게 증가합니다.	
+OSDMessage	System reset.	시스템을 초기화합니다.	
+OSDMessage	Loading state from '{}'...	'{}'에서 상태 불러오는 중...	
+OSDMessage	State saved to '{}'.	상태가 '{}'(으)로 저장되었습니다.	
+OSDMessage	Failed to initialize %s renderer, falling back to software renderer.	%s 렌더러를 초기화하지 못하여 소프트웨어 렌더러로 되돌아갔습니다.	fix
+OSDMessage	This save state was created with a different BIOS version or patch options. This may cause stability issues.	이 저장 상태는 다른 바이오스 버전 또는 패치 옵션으로 생성되었습니다. 이로 인해 안정성 문제가 발생할 수 있습니다.	
+OSDMessage	WARNING: CPU overclock (%u%%) was different in save state (%u%%).	경고 : CPU 오버클럭(%u%%)이 상태 저장(%u%%)와 다릅니다.	
+OSDMessage	Failed to open CD image from save state '{}': {}.\nUsing existing image '{}', this may result in instability.	저장 상태 '{}': {}에서 CD 이미지를 열지 못했습니다.\n기존 이미지 '{}'을 사용하면 불안정해질 수 있습니다.	
+OSDMessage	Rewinding is not enabled.	되감기가 활성화되지 않았습니다.	
+OSDMessage	No cheats are loaded.	치트가 불러와지지 않았습니다.	
+OSDMessage	{} cheats are now active.	{} 치트가 활성화되었습니다.	
+OSDMessage	{} cheats are now inactive.	{} 치트가 비활성화되었습니다.	
+OSDMessage	Swapped memory card ports. Both ports have a memory card.	메모리 카드 포트 교체. 두 포트 모두 메모리 카드가 있습니다.	
+OSDMessage	Swapped memory card ports. Port 2 has a memory card, Port 1 is empty.	메모리 카드 포트를 교체했습니다. 포트 2에는 메모리 카드가 있고 포트 1은 비어 있습니다.	
+OSDMessage	Swapped memory card ports. Port 1 has a memory card, Port 2 is empty.	메모리 카드 포트를 교체했습니다. 포트1에는 메모리 카드가 있고 포트2는 비어 있습니다.	
+OSDMessage	Swapped memory card ports. Neither port has a memory card.	메모리 카드 포트를 교체했습니다. 두 포트 모두 메모리 카드가 없습니다.	
+OSDMessage	Failed to open disc image '{}': {}.	디스크 이미지 '{}': {}을(를) 열지 못했습니다.	
+OSDMessage	Inserted disc '{}' ({}).	디스크 '{}'({})을 삽입했습니다.	
+OSDMessage	Failed to switch to subimage %u in '%s': %s.	하위 이미지 %u(으)로 전환하지 못했습니다('%s') : %s.	fix
+OSDMessage	Switched to sub-image %s (%u) in '%s'.	하위 이미지 %s(%u)(으)로 전환되었습니다('%s').	fix
+OSDMessage	Switching to {}{} GPU renderer.	GPU 렌더러 {}{}로 전환 중입니다.	
+OSDMessage	Switching to {} audio backend.	{} 음향 후처리로 전환 중입니다.	
+OSDMessage	Switching to {} CPU execution mode.	{} CPU 실행 모드로 전환 중입니다.	
+OSDMessage	Recompiler options changed, flushing all blocks.	리컴파일러 옵션이 변경되어 모든 블록이 플러시되었습니다.	
+OSDMessage	Failed to save undo load state:\n{}	불러오기 취소 상태를 저장하지 못했습니다 :\n{}	new
+OSDMessage	Started dumping audio to '%s'.	음향을 '%s'로 추출하기 시작했습니다.	
+OSDMessage	Failed to start dumping audio to '%s'.	음향을 '%s'로 추출하지 못했습니다.	
+OSDMessage	Stopped dumping audio.	음향 추출을 중지했습니다.	
+OSDMessage	Failed to load cheats from '%s'.	'%s'에서 치트를 불러오지 못했습니다.	
+OSDMessage	{} cheats are enabled. This may result in instability.	{} 치트가 활성화되었습니다. 이로 인해 불안정해질 수도 있습니다.	
+OSDMessage	Failed to save cheat list to '%s'	치트 목록을 '%s'에 저장 실패	
+OSDMessage	Saved {} cheats to '{}'.	'{}'에 {} 치트를 저장했습니다.	
+OSDMessage	Deleted cheat list '{}'.	치트 목록 '{}'을(를) 삭제했습니다.	
+OSDMessage	Cheat '%s' enabled.	치트 '%s'가 활성화되었습니다.	
+OSDMessage	Cheat '%s' disabled.	치트 '%s'가 비활성화되었습니다.	
+OSDMessage	Applied cheat '%s'.	치트 '%s'(을)를 적용했습니다.	
+OSDMessage	Cheat '%s' is already enabled.	치트 '%s'(이)가 이미 활성화되었습니다.	
+OSDMessage	Widescreen hack is now enabled, and aspect ratio is set to {}.	와이드스크린 핵이 활성화되어 종횡비가 {}(으)로 설정됩니다.	
+OSDMessage	Widescreen hack is now disabled, and aspect ratio is set to {}.	와이드스크린 핵이 비활성화되어 종횡비가 {}(으)로 설정됩니다.	
+OSDMessage	Switching to {} renderer...	{} 렌더러로 전환 중...	new
+OSDMessage	Failed to load post-processing chain: {}	후처리 체인을 불러오지 못함 : {}	
+OSDMessage	No post-processing shaders are selected.	후처리 셰이더가 선택되지 않았습니다.	
+OSDMessage	Post-processing is now enabled.	이제 후처리가 활성화되었습니다.	
+OSDMessage	Post-processing is now disabled.	이제 후처리가 비활성화되었습니다.	
+OSDMessage	Post-processing shaders reloaded.	후처리 셰이더를 다시 불러왔습니다.	
+System	Error	오류	
+System	Failed to boot system: {}	시스템을 부팅하지 못했습니다 : {}	new
+System	Failed to load state: {}	상태를 불러오지 못했습니다 : {}	new
+System	Failed to save state: {}	상태를 저장하지 못했습니다 : {}	new
+System	Compatibility settings are not enabled. Some games may not function correctly.	호환성 설정이 활성화되어 있지 않습니다. 일부 게임이 제대로 작동하지 않을 수 있습니다.	new
+System	Failed to load %s BIOS.	%s 바이오스를 불러오지 못했습니다.	
+System	Incorrect BIOS image size	잘못된 바이오스 이미지 크기	
+System	Save state is incompatible: minimum version is {0} but state is version {1}.	상태 저장 파일이 호환되지 않습니다 : 최소 버전은 {0}이지만 파일 버전은 {1}입니다.	new
+System	Save state is incompatible: maximum version is {0} but state is version {1}.	상태 저장 파일이 호환되지 않습니다 : 최대 버전은 {0}이지만 파일 버전은 {1}입니다.	new
+System	Failed to open CD image '{}' used by save state:\n	상태 저장 파일에서 사용하는 CD 이미지 '{}'을(를) 열지 못했습니다 :\n	new
+System	Failed to switch to subimage {} in CD image '{}' used by save state:\n	상태 저장 파일에서 사용하는 CD 이미지 '{1}'의 하위 이미지 {0}(으)로 전환하지 못했습니다 :\n	new
+System	Per-game memory card cannot be used for slot {} as the running game has no code. Using shared card instead.	실행 중인 게임에 코드가 없으므로 게임별 메모리 카드를 {} 슬롯에 사용할 수 없습니다. 대신 공유 카드를 사용하십시오.	
+System	Per-game memory card cannot be used for slot {} as the running game has no title. Using shared card instead.	실행 중인 게임에 타이틀이 없으므로 게임별 메모리 카드를 {} 슬롯에 사용할 수 없습니다. 대신 공유 카드를 사용하십시오.	
+System	Using disc-specific memory card '{}' instead of per-game card.	게임별 카드 대신 디스크별 메모리 카드 '{}' 사용.	
+System	Per-game memory card cannot be used for slot {} as the running game has no path. Using shared card instead.	실행 중인 게임에 경로가 없으므로 게임별 메모리 카드를 {} 슬롯에 사용할 수 없습니다. 대신 공유 카드를 사용하십시오.	
+System	Game changed, reloading memory cards.	게임이 변경되어 메모리 카드를 다시 불러옵니다.	
+System	You are attempting to run a libcrypt protected game without an SBI file:\n\n{0}: {1}\n\nThe game will likely not run properly.\n\nPlease check the README for instructions on how to add an SBI file.\n\nDo you wish to continue?	SBI 파일 없이 libcrypt로 보호된 게임을 실행하려고 합니다:\n\n{0} : {1}\n\n게임이 제대로 실행되지 않을 수 있습니다.\n\nSBI 파일을 추가하는 방법에 대한 지침은 사용 설명서를 확인하세요.\n\n계속하시겠습니까?	
+System	You are attempting to run a libcrypt protected game without an SBI file:\n\n{0}: {1}\n\nYour dump is incomplete, you must add the SBI file to run this game. \n\nThe name of the SBI file must match the name of the disc image.	SBI 파일 없이 libcrypt로 보호된 게임을 실행하려고 합니다:\n\n{0} : {1}\n\n덤프가 불완전하므로 이 게임을 실행하려면 SBI 파일을 추가해야 합니다. \n\nSBI 파일 이름은 디스크 이미지의 이름과 일치해야 합니다.	
+System	CPU clock speed is set to {}% ({} / {}). This may crash games.	CPU 클럭 속도는 {}%({} / {})로 설정됩니다. 이로 인해 게임이 중단될 수 있습니다.	
+System	CD-ROM read speedup set to {}x (effective speed {}x). This may crash games.	CD-ROM 읽기 속도를 {}배속(유효 속도 {}배속)으로 설정했습니다. 이로 인해 게임이 중단될 수 있습니다.	
+System	CD-ROM seek speedup set to {}. This may crash games.	CD-ROM 탐색 속도 향상이 {}로 설정되었습니다. 이로 인해 게임이 중단될 수 있습니다.	
+System	Instant	인스턴트	
+System	Force NTSC timings is enabled. Games may run at incorrect speeds.	강제 NTSC 타이밍이 활성화되었습니다. 게임이 잘못된 속도로 실행될 수 있습니다.	
+System	Multisample anti-aliasing is enabled, some games may not render correctly.	다중 표본 앤티 앨리어싱이 활성화되어 있으면 일부 게임이 올바르게 렌더링되지 않을 수 있습니다.	
+System	8MB RAM is enabled, this may be incompatible with some games.	8MB RAM이 활성화되어 있으며 일부 게임에서는 호환되지 않을 수 있습니다.	
+System	Failed to save resume state: {}	재개 상태를 저장하지 못했습니다 : {}	new
+System	Invalid version {} ({} version {})	잘못된 버전 {}({} 버전 {})	
+NoGUIHost	Input device {0} ({1}) connected.	입력 장치 {0}({1})이(가) 연결되었습니다.	new
+NoGUIHost	Input device {} disconnected.	입력 장치 {}의 연결이 해제되었습니다.	new
+NoGUIHost	Failed to open host display.	호스트 디스플레이를 열지 못했습니다.	new
+NoGUIHost	Failed to create render window.	렌더링 창을 만들지 못했습니다.	new
+NoGUIHost	File '{}' does not exist.	'{}' 파일이 없습니다.	new
+NoGUIHost	The specified save state does not exist.	지정한 상태 저장 파일이 없습니다.	new
+Settings	Automatic	자동	new
+Settings	Disallowed	허용 안 함	fix
+Settings	Allowed	허용	
+Settings	Screen Resolution	화면 해상도	new
+Settings	Internal Resolution	내부 해상도	new
+Settings	Internal Resolution (Aspect Uncorrected)	내부 해상도(종횡비 미보정)	new
+Settings	PNG		
+Settings	JPEG		
+Settings	WebP		
+Achievements	{} (Hardcore Mode)	{} (하드코어 모드)	
+Achievements	You have unlocked {0} of {1} achievements, and earned {2} of {3} points.	{1}개의 도전 과제 중 {0}개를 잠금 해제하고 {3}점 중 {2}점을 획득했습니다.	fix
+Achievements	This game has no achievements.	이 게임에는 도전 과제가 없습니다.	fix
+Achievements	Hardcore mode will be enabled on system reset.	하드코어 모드는 시스템 재설정 시, 활성화됩니다.	
+Achievements	{} (Unofficial)	{}(비공식)	
+Achievements	Mastered {}	마스터{}	
+Achievements	{} achievements, {} points	{}개의 도전 과제, {}점	
+Achievements	Leaderboard attempt started.	순위표 시도가 시작되었습니다.	
+Achievements	Leaderboard attempt failed.	순위표 시도에 실패했습니다.	
+Achievements	Your Time: {}{}	사용 시간 : {}{}	
+Achievements	Your Score: {}{}	현재 점수 : {}{}	
+Achievements	Your Value: {}{}	현재 가치 : {}{}	
+Achievements	 (Submitting)	 (제출)	
+Achievements	Your Time: {} (Best: {})	사용 시간 : {}(최고 기록 : {})	
+Achievements	Your Score: {} (Best: {})	현재 점수 : {}(최고 기록 : {})	
+Achievements	Your Value: {} (Best: {})	현재 가치 : {}(최고 기록 : {})	
+Achievements	{}\nLeaderboard Position: {} of {}	{}\n순위표 위치 : {}의 {}	
+Achievements	Server error in {}:\n{}	{}의 서버 오류 :\n{}	
+Achievements	Achievements Disconnected	도전 과제 연결 끊김	
+Achievements	An unlock request could not be completed. We will keep retrying to submit this request.	도전 과제 연결이 끊겨 잠금 해제 요청을 완료하지 못했습니다. 이 요청을 제출하도록 계속 시도하겠습니다.	
+Achievements	Achievements Reconnected	다시 연결된 도전 과제	
+Achievements	All pending unlock requests have completed.	보류 중인 모든 잠금 해제 요청이 완료되었습니다.	
+Achievements	Hardcore mode is now enabled.	이제 하드코어 모드가 비활성화되었습니다.	
+Achievements	Hardcore mode is now disabled.	하드코어 모드는 시스템 재설정 시, 활성화됩니다.	
+Achievements	Score: {} ({} softcore)\nUnread messages: {}	점수 : {}({} 소프트코어)\n읽지 않은 메시지: {}	
+Achievements	Confirm Hardcore Mode	하드코어 모드 확인	
+Achievements	{0} cannot be performed while hardcore mode is active. Do you want to disable hardcore mode? {0} will be cancelled if you select No.	하드 코어 모드가 활성화되어 있는 동안에는 {0}을(를) 수행할 수 없습니다. 하드코어 모드를 비활성화하시겠습니까? 아니요를 선택하면 {0}이(가) 취소됩니다.	
+Achievements	Cannot {} while hardcode mode is active.	하드코드 모드가 활성화되어 있는 동안에는 {}할 수 없습니다.	
+Achievements	Yes	예	
+Achievements	No	아니오	
+Achievements	Active Challenge Achievements	활성 도전 과제	
+Achievements	 (Hardcore Mode)	 (하드코어 모드)	
+Achievements	You have unlocked all achievements and earned {} points!	모든 도전 과제를 봉인 해제하고 {}점을 획득했습니다!	
+Achievements	You have unlocked {0} of {1} achievements, earning {2} of {3} possible points.	{1}개의 도전 과제 중 {0}개를 잠금 해제하여 {3}점 중 {2}점을 획득했습니다.	
+Achievements	Locked	잠김	
+Achievements	Unknown	알 수 없음	
+Achievements	Unlocked	잠금 해제	
+Achievements	Unsupported	지원되지 않음	
+Achievements	Recently Unlocked	최근 잠금 해제	
+Achievements	Unofficial	비공식	
+Achievements	Active Challenges	도전 과제 활성화	
+Achievements	Almost There	거의 도착	
+Achievements	XXX points	XXX점	
+Achievements	{} points	{}점	
+Achievements	{} point	{}점	
+Achievements	Unlocked: {}	잠금 해제 : {}	
+Achievements	This game has {} leaderboards.	이 게임에는 {} 순위표가 있습니다.	
+Achievements	Submitting scores is disabled because hardcore mode is off. Leaderboards are read-only.	하드코어 모드가 꺼져 있으므로 점수 제출이 불가능합니다. 순위표는 읽기 전용입니다.	
+Achievements	Show Best	최고 기록 표시	
+Achievements	Show Nearby	주변 표시	
+Achievements	Rank	순위	
+Achievements	Name	이름	
+Achievements	Time	시간	
+Achievements	Score	점수	
+Achievements	Value	값	
+Achievements	Date Submitted	제출일	
+Achievements	Downloading leaderboard data, please wait...	순위표 데이터를 내려받는 중입니다... 잠시만 기다려주세요...	
+Achievements	Loading...	불러오는 중...	
+Achievements	Leaderboard download failed	순위표 내려받기 실패	
+Achievements	Loading state	상태 불러오기	
+Achievements	Resuming state	상태 재개	
+AnalogController	Controller {} switched to analog mode.	컨트롤러{}가 아날로그 모드로 전환되었습니다.	
+AnalogController	Controller {} switched to digital mode.	컨트롤러{}이(가) 디지털 모드로 전환되었습니다.	
+AnalogController	Controller {} is locked to analog mode by the game.	컨트롤러{}가 게임에서 아날로그 모드로 잠겨 있습니다.	
+AnalogController	Controller {} is locked to digital mode by the game.	컨트롤러{}가 게임에 의해 디지털 모드로 잠겨 있습니다.	
+AnalogController	D-Pad Up	십자 버튼 ↑	
+AnalogController	D-Pad Right	십자 버튼 →	
+AnalogController	D-Pad Down	십자 버튼 ↓	
+AnalogController	D-Pad Left	십자 버튼 ←	
+AnalogController	Triangle	△	
+AnalogController	Circle	○	
+AnalogController	Cross	×	fix
+AnalogController	Square	□	
+AnalogController	Select	선택	
+AnalogController	Start	시작	
+AnalogController	Analog Toggle	아날로그 전환	
+AnalogController	L1	L1	
+AnalogController	R1	R1	
+AnalogController	L2	L2	
+AnalogController	R2	R2	
+AnalogController	L3	L3	
+AnalogController	R3	R3	
+AnalogController	Left Stick Left	왼쪽 스틱 ←	
+AnalogController	Left Stick Right	왼쪽 스틱 →	
+AnalogController	Left Stick Down	왼쪽 스틱 ↓	
+AnalogController	Left Stick Up	왼쪽 스틱 ↑	
+AnalogController	Right Stick Left	오른쪽 스틱 ←	
+AnalogController	Right Stick Right	오른쪽 스틱 →	
+AnalogController	Right Stick Down	오른쪽 스틱 ↓	
+AnalogController	Right Stick Up	오른쪽 스틱 ↑	
+AnalogController	Not Inverted	반전되지 않음	
+AnalogController	Invert Left/Right	좌우 반전	
+AnalogController	Invert Up/Down	상하 반전	
+AnalogController	Invert Left/Right + Up/Down	상하좌우 반전	
+AnalogController	Force Analog Mode on Reset	재설정 시 아날로그 모드 강제 적용	
+AnalogController	Forces the controller to analog mode when the console is reset/powered on.	콘솔을 다시 설정하거나 전원을 켤 때, 컨트롤러를 아날로그 모드로 강제 전환합니다.	
+AnalogController	Use Analog Sticks for D-Pad in Digital Mode	디지털 모드에서 십자 버튼에 아날로그 스틱 사용	
+AnalogController	Allows you to use the analog sticks to control the d-pad in digital mode, as well as the buttons.	아날로그 스틱을 사용하여 디지털 모드에서 십자 버튼과 페이스 버튼을 제어할 수 있습니다.	
+AnalogController	Analog Deadzone	아날로그 데드 존	
+AnalogController	Sets the analog stick deadzone, i.e. the fraction of the stick movement which will be ignored.	아날로그 스틱 데드 존, 즉 무시할 스틱 움직임의 비율을 설정합니다.	
+AnalogController	Analog Sensitivity	아날로그 감도	
+AnalogController	Sets the analog stick axis scaling factor. A value between 130% and 140% is recommended when using recent controllers, e.g. DualShock 4, Xbox One Controller.	아날로그 스틱 축 배율을 설정합니다. 듀얼 쇼크 4, Xbox One 컨트롤러와 같은 최신 컨트롤러를 사용하는 경우 130%에서 140% 사이의 값을 사용하는 것이 좋습니다.	
+AnalogController	Button/Trigger Deadzone	버튼/트리거 데드 존	
+AnalogController	Sets the deadzone for activating buttons/triggers, i.e. the fraction of the trigger which will be ignored.	버튼/트리거 활성화 데드 존, 즉 무시할 트리거의 비율을 설정합니다.	
+AnalogController	Vibration Bias	진동 강도	
+AnalogController	Sets the rumble bias value. If rumble in some games is too weak or not functioning, try increasing this value.	럼블 바이어스 값을 설정합니다. 일부 게임에서 럼블이 너무 약하거나 작동하지 않는 경우 이 값을 높여 보세요.	
+AnalogController	Invert Left Stick	좌측 스틱 반전	
+AnalogController	Inverts the direction of the left analog stick.	좌측 아날로그 스틱의 방향을 반전시킵니다.	
+AnalogController	Invert Right Stick	우측 스틱 반전	
+AnalogController	Inverts the direction of the right analog stick.	우측 아날로그 스틱의 방향을 반전시킵니다.	
+AnalogJoystick	Controller %u switched to analog mode.	컨트롤러 %u가 아날로그 모드로 전환되었습니다.	
+AnalogJoystick	Controller %u switched to digital mode.	컨트롤러 %u가 디지털 모드로 전환되었습니다.	
+AnalogJoystick	D-Pad Up	십자 버튼 ↑	
+AnalogJoystick	D-Pad Right	십자 버튼 →	
+AnalogJoystick	D-Pad Down	십자 버튼 ↓	
+AnalogJoystick	D-Pad Left	십자 버튼 ←	
+AnalogJoystick	Triangle	△	
+AnalogJoystick	Circle	○	
+AnalogJoystick	Cross	×	fix
+AnalogJoystick	Square	□	
+AnalogJoystick	Select	선택	
+AnalogJoystick	Start	시작	
+AnalogJoystick	Mode Toggle	모드 전환	
+AnalogJoystick	L1	L1	
+AnalogJoystick	R1	R1	
+AnalogJoystick	L2	L2	
+AnalogJoystick	R2	R2	
+AnalogJoystick	L3	L3	
+AnalogJoystick	R3	R3	
+AnalogJoystick	Left Stick Left	왼쪽 스틱 ←	
+AnalogJoystick	Left Stick Right	왼쪽 스틱 →	
+AnalogJoystick	Left Stick Down	왼쪽 스틱 ↓	
+AnalogJoystick	Left Stick Up	왼쪽 스틱 ↑	
+AnalogJoystick	Right Stick Left	오른쪽 스틱 ←	
+AnalogJoystick	Right Stick Right	오른쪽 스틱 →	
+AnalogJoystick	Right Stick Down	오른쪽 스틱 ↓	
+AnalogJoystick	Right Stick Up	오른쪽 스틱 ↑	
+AnalogJoystick	Not Inverted	반전되지 않음	
+AnalogJoystick	Invert Left/Right	좌우 반전	
+AnalogJoystick	Invert Up/Down	상하 반전	
+AnalogJoystick	Invert Left/Right + Up/Down	상하좌우 반전	
+AnalogJoystick	Analog Deadzone	아날로그 데드 존	
+AnalogJoystick	Sets the analog stick deadzone, i.e. the fraction of the stick movement which will be ignored.	아날로그 스틱 데드 존, 즉 무시할 스틱 움직임의 비율을 설정합니다.	
+AnalogJoystick	Analog Sensitivity	아날로그 감도	
+AnalogJoystick	Sets the analog stick axis scaling factor. A value between 130% and 140% is recommended when using recent controllers, e.g. DualShock 4, Xbox One Controller.	아날로그 스틱 축 배율을 설정합니다. 듀얼 쇼크 4, Xbox One 컨트롤러와 같은 최신 컨트롤러를 사용하는 경우 130%에서 140% 사이의 값을 사용하는 것이 좋습니다.	
+AnalogJoystick	Invert Left Stick	우측 스틱 반전	
+AnalogJoystick	Inverts the direction of the left analog stick.	좌측 아날로그 스틱의 방향을 반전시킵니다.	
+AnalogJoystick	Invert Right Stick	우측 스틱 반전	
+AnalogJoystick	Inverts the direction of the right analog stick.	우측 아날로그 스틱의 방향을 반전시킵니다.	
+AudioBackend	Null (No Output)	없음(출력 없음)	
+AudioBackend	Nintendo Switch		
+AudioBackend	Cubeb	Cubeb	
+AudioBackend	SDL		
+AudioBackend	XAudio2	XAudio2	
+AudioStream	None	없음	
+AudioStream	Resampling	재표본화	
+AudioStream	Time Stretching	시간 관리	
+CDImageHasher	Computing hash for Track {}/Index {}...	트랙 {}/인덱스 {}의 해시를 계산하는 중...	new
+CPUExecutionMode	Interpreter (Slowest)	인터프리터(가장 느림)	
+CPUExecutionMode	Cached Interpreter (Faster)	캐시된 인터프리터(빠름)	
+CPUExecutionMode	Recompiler (Fastest)	리컴파일러(가장 빠름)	
+CPUExecutionMode	New Recompiler (Experimental)	새로운 리컴파일러(실험용)	
+CPUFastmemMode	Disabled (Slowest)	비활성화(가장 느림)	
+CPUFastmemMode	MMap (Hardware, Fastest, 64-Bit Only)	MMap(하드웨어, 가장 빠름, 64비트 전용)	
+CPUFastmemMode	LUT (Faster)	LUT(빠름)	
+Cheats	Gameshark	게임샤크	
+Cheats	Automatic (Frame End)	자동(프레임 종단)	
+Cheats	Manual	수동	
+CommonHost	Default Output Device	기본 출력 장치	
+ConsoleRegion	Auto-Detect	자동 감지	
+ConsoleRegion	NTSC-J (Japan)	NTSC-J(한국/일본)	
+ConsoleRegion	NTSC-U/C (US, Canada)	NTSC-U/C(미국/캐나다)	
+ConsoleRegion	PAL (Europe, Australia)	PAL(유럽/호주)	
+ControllerType	Analog Controller	아날로그 컨트롤러	
+ControllerType	Analog Joystick	아날로그 조이스틱	
+ControllerType	Not Connected	연결 안 됨	
+ControllerType	Digital Controller	디지털 컨트롤러	
+ControllerType	GunCon	건콘	
+ControllerType	NeGcon	네지콘	
+ControllerType	NeGcon with Rumble	럼블 지원 네지콘	new
+ControllerType	PlayStation Mouse	PlayStation 마우스	
+ControllerType	None	없음	
+ControllerType	Analog Controller (DualShock)	아날로그 컨트롤러(DualShock)	
+ControllerType	NeGcon Rumble	네지콘 럼블	new
+DebuggerWindow	Execute		
+DebuggerWindow	Read		
+DebuggerWindow	Write		
+DebuggerWindow	Added breakpoint at 0x%08X.		
+DebuggerWindow	Removed %s breakpoint at 0x%08X.		
+DebuggerWindow	0x%08X is not a call instruction.		
+DebuggerWindow	Can't step over double branch at 0x%08X		
+DebuggerWindow	Stepping over to 0x%08X.		
+DebuggerWindow	Instruction read failed at %08X while searching for function end.		
+DebuggerWindow	Stepping out to 0x%08X.		
+DebuggerWindow	No return instruction found after %u instructions for step-out at %08X.		
+DigitalController	D-Pad Up	십자 버튼 ↑	
+DigitalController	D-Pad Right	십자 버튼 →	
+DigitalController	D-Pad Down	십자 버튼 ↓	
+DigitalController	D-Pad Left	십자 버튼 ←	
+DigitalController	Triangle	△	
+DigitalController	Circle	○	
+DigitalController	Cross	×	fix
+DigitalController	Square	□	
+DigitalController	Select	선택	
+DigitalController	Start	시작	
+DigitalController	L1	L1	
+DigitalController	R1	R1	
+DigitalController	L2	L2	
+DigitalController	R2	R2	
+DigitalController	Force Pop'n Controller Mode	팝엔 컨트롤러 강제 모드	
+DigitalController	Forces the Digital Controller to act as a Pop'n Controller.	디지털 컨트롤러가 팝앤 컨트롤러로 작동하도록 강제합니다.	
+DiscRegion	NTSC-J (Japan)	NTSC-J(한국/일본)	
+DiscRegion	NTSC-U/C (US, Canada)	NTSC-U/C(미국/캐나다)	
+DiscRegion	Other	기타	
+DiscRegion	PAL (Europe, Australia)	PAL(유럽/호주)	
+DiscRegion	Non-PS1	PS1 아님	
+DisplayAlignment	Center	중앙	
+DisplayAlignment	Left / Top	←/↑	
+DisplayAlignment	Right / Bottom	→/↓	
+DisplayAspectRatio	Auto (Game Native)	자동(게임 원본)	
+DisplayAspectRatio	Stretch To Fill	늘려서 채우기	
+DisplayAspectRatio	Custom	사용자 정의	
+DisplayCropMode	None	없음	
+DisplayCropMode	Only Overscan Area	오버스캔 영역만	
+DisplayCropMode	All Borders	모든 외곽선	
+DisplayDeinterlacingMode	Disabled (Flickering)	비활성화(깜빡임)	new
+DisplayDeinterlacingMode	Weave (Combing)	위브(빗살 무늬)	new
+DisplayDeinterlacingMode	Blend (Blur)	블렌드(흐림)	new
+DisplayDeinterlacingMode	Adaptive (FastMAD)	적응형(FastMAD)	new
+DisplayScalingMode	Nearest-Neighbor	최근린	
+DisplayScalingMode	Bilinear (Smooth)	쌍선형(부드럽게)	
+DisplayScalingMode	Nearest-Neighbor (Integer)	최근린(정수)	
+DisplayScalingMode	Bilinear (Sharp)	쌍선형(선명하게)	
+GPU	Saving screenshot to '{}'.	스크린샷을 '{}'에 저장하는 중입니다.	new
+GPU	Failed to save screenshot to '{}'.	스크린샷을 '{}'에 저장하지 못했습니다.	new
+GPUDevice	Error	오류	
+GPUDevice	OpenGL renderer unavailable, your driver or hardware is not recent enough. OpenGL 3.1 or OpenGL ES 3.1 is required.	OpenGL 렌더러를 사용할 수 없거나 드라이버 또는 하드웨어가 충분히 최신 버전이 아닙니다. OpenGL 3.1 또는 OpenGL ES 3.1이 필요합니다.	
+GPUDownsampleMode	Disabled	비활성화	
+GPUDownsampleMode	Box (Downsample 3D/Smooth All)	박스(3D 다운샘플링/모두 부드럽게)	
+GPUDownsampleMode	Adaptive (Preserve 3D/Smooth 2D)	적응형(3D 유지/2D 부드럽게)	
+GPULineDetectMode	Disabled	비활성화	new
+GPULineDetectMode	Quads	사각형	new
+GPULineDetectMode	Triangles (Basic)	삼각형(기본)	new
+GPULineDetectMode	Triangles (Aggressive)	삼각형(적극적)	new
+GPURenderer	Automatic	자동	
+GPURenderer	Direct3D 11		
+GPURenderer	Direct3D 12		
+GPURenderer	Metal		
+GPURenderer	Vulkan		
+GPURenderer	OpenGL		
+GPURenderer	Hardware (deko3D)	하드웨어(deko3D)	new
+GPURenderer	Software	소프트웨어	
+GPUTextureFilter	Nearest-Neighbor	최근린	
+GPUTextureFilter	Bilinear	쌍선형	
+GPUTextureFilter	Bilinear (No Edge Blending)	쌍선형(에지 블렌딩 없음)	
+GPUTextureFilter	JINC2 (Slow)	JINC2(느림)	
+GPUTextureFilter	JINC2 (Slow, No Edge Blending)	JINC2(느림, 에지 블렌딩 없음)	
+GPUTextureFilter	xBR (Very Slow)	xBR(매우 느림)	
+GPUTextureFilter	xBR (Very Slow, No Edge Blending)	xBR(매우 느림, 에지 블렌딩 없음)	
+GPUWireframeMode	Disabled	비활성화	
+GPUWireframeMode	Overlay Wireframe	와이어프레임 오버레이	
+GPUWireframeMode	Only Wireframe	와이어프레임 전용	
+GPU_HW	Resolution scale set to {0}x (display {1}x{2}, VRAM {3}x{4})	해상도 배율이 {0}x로 설정됨(디스플레이 {1}x{2}, VRAM {3}x{4})	
+GPU_HW	Multisample anti-aliasing set to {}x (SSAA).	다중 샘플 앤티 앨리어싱이 {}배(SSAA)로 설정되었습니다.	
+GPU_HW	Multisample anti-aliasing set to {}x.	다중 샘플 앤티 앨리어싱이 {}배로 설정되었습니다.	
+GPU_HW	{}x MSAA is not supported, using {}x instead.	{}배 MSAA는 지원되지 않습니다. 대신 {}배를 사용하세요.	
+GPU_HW	SSAA is not supported, using MSAA instead.	SSAA는 지원되지 않아 MSAA를 사용합니다.	
+GPU_HW	Texture filter '{}' is not supported with the current renderer.	텍스처 필터 '{}'는 현재 렌더러에서 지원하지 않습니다.	
+GPU_HW	Geometry shaders are not supported by your GPU, and are required for wireframe rendering.	기하 셰이더는 GPU에서 지원되지 않으며 와이어프레임 렌더링에 필요합니다.	
+GPU_HW	Resolution scale {0}x is not divisible by downsample scale {1}x, using {2}x instead.	해상도 배율 {0}배는 다운샘플링 스케일 {1}배로 나눌 수 없으며 대신 {2}배를 사용합니다.	
+GPU_HW	Resolution scale {0}x not supported for adaptive downsampling, using {1}x.	적응형 다운샘플링에는 해상도 배율 {0}배가 지원되지 않으며, {1}배를 사용합니다.	
+GS	Saved screenshot to '{}'.	스크린샷을 '{}'에 저장했습니다.	new
+GameList	Disc	디스크	
+GameList	PS-EXE	PS-EXE	
+GameList	Playlist	재생 목록	
+GameList	PSF	PSF	
+GameList	Never	미 실행	
+GameList	Today	오늘	
+GameList	Yesterday	어제	
+GameList	{}h {}m	{}시 {}분	
+GameList	{}h {}m {}s	{}시 {}분 {}초	
+GameList	{}m {}s	{}분 {}초	
+GameList	{}s	{}초	
+GameList	None	없음	
+GameList	{} hours	{}시	
+GameList	{} minutes	{}분	
+GameListCompatibilityRating	Unknown	알 수 없음	
+GameListCompatibilityRating	Doesn't Boot	부팅 안됨	
+GameListCompatibilityRating	Crashes In Intro	인트로에서 충돌	
+GameListCompatibilityRating	Crashes In-Game	게임 내 충돌	
+GameListCompatibilityRating	Graphical/Audio Issues	그래픽/음향 문제	
+GameListCompatibilityRating	No Issues	문제 없음	
+GunCon	Trigger	트리거	
+GunCon	Shoot Offscreen	오프스크린 촬영	
+GunCon	A	A	
+GunCon	B	B	
+GunCon	Relative Left	상대 이동 ←	new
+GunCon	Relative Right	상대 이동 →	new
+GunCon	Relative Up	상대 이동 ↑	new
+GunCon	Relative Down	상대 이동 ↓	new
+GunCon	Crosshair Image Path	십자선 이미지 경로	
+GunCon	Path to an image to use as a crosshair/cursor.	십자선/커서로 사용할 이미지의 경로입니다.	
+GunCon	Crosshair Image Scale	십자선 이미지 배율	
+GunCon	Scale of crosshair image on screen.	화면의 십자선 이미지 배율입니다.	
+GunCon	Cursor Color	커서 색상	
+GunCon	Applies a color to the chosen crosshair images, can be used for multiple players. Specify in HTML/CSS format (e.g. #aabbcc)	선택한 십자선 이미지에 색상을 적용하며 여러 플레이어에 사용할 수 있습니다. HTML/CSS 형식으로 지정(예 : #aabbcc)	
+GunCon	X Scale	X 배율	
+GunCon	Scales X coordinates relative to the center of the screen.	화면 중앙을 기준으로 X 좌표의 배율을 조정합니다.	
+HostInterface	Failed to load configured BIOS file '%s'	구성된 바이오스 파일 '%s' 불러오기 실패	
+HostInterface	No BIOS image found for %s region	%s 지역 코드에 대한 바이오스 이미지를 찾지 못함	fix
+Hotkeys	You cannot pause until another {:.1f} seconds have passed.	{:.1f}초가 더 지날 때까지 일시 중지할 수 없습니다.	
+Hotkeys	General	일반	
+Hotkeys	Open Pause Menu	일시 중지 메뉴 열기	
+Hotkeys	Fast Forward	빨리 감기	
+Hotkeys	Toggle Fast Forward	빨리 감기 전환	
+Hotkeys	Turbo	터보	
+Hotkeys	Toggle Turbo	터보 전환	
+Hotkeys	Toggle Fullscreen	전체 화면 전환	
+Hotkeys	Toggle Pause	일시 중지 전환	
+Hotkeys	Power Off System	시스템 전원 끔	
+Hotkeys	Save Screenshot	스크린샷 저장	
+Hotkeys	Open Achievement List	도전 과제 목록 열기	
+Hotkeys	Open Leaderboard List	순위표 목록 열기	
+Hotkeys	Reset System	시스템 초기화	
+Hotkeys	System	시스템	
+Hotkeys	Change Disc	디스크 교체	
+Hotkeys	Swap Memory Card Slots	메모리 카드 슬롯 교체	
+Hotkeys	Frame Step	프레임 단계	
+Hotkeys	Rewind	되감기	
+Hotkeys	Toggle Cheats	치트 전환	
+Hotkeys	Toggle Patch Codes	패치 코드 전환	
+Hotkeys	Toggle Clock Speed Control (Overclocking)	클럭 속도 제어 전환(오버클럭)	
+Hotkeys	Increase Emulation Speed	에뮬레이션 가속	
+Hotkeys	Decrease Emulation Speed	에뮬레이션 감속	
+Hotkeys	Reset Emulation Speed	에뮬레이션 속도 초기화	
+Hotkeys	Graphics	그래픽	
+Hotkeys	Toggle Software Rendering	소프트웨어 렌더링 전환	
+Hotkeys	Toggle PGXP	PGXP 전환	
+Hotkeys	Increase Resolution Scale	해상도 배율 확대	
+Hotkeys	Decrease Resolution Scale	해상도 배율 축소	
+Hotkeys	Toggle Post-Processing	후처리 전환	
+Hotkeys	Reload Post Processing Shaders	포스트 프로세싱 셰이더 다시 불러오기	
+Hotkeys	Reload Texture Replacements	텍스처 대체 미리 불러오기	
+Hotkeys	Toggle Widescreen	와일드스크린 전환	
+Hotkeys	Toggle PGXP Depth Buffer	PGXP 깊이 버퍼 전환	
+Hotkeys	Toggle PGXP CPU Mode	PGXP CPU 모드 전환	
+Hotkeys	Audio	음향	
+Hotkeys	Toggle Mute	음 소거 전환	
+Hotkeys	Toggle CD Audio Mute	CD 음 소거 전환	
+Hotkeys	Volume Up	음량 높이기	
+Hotkeys	Volume Down	음량 낮추기	
+Hotkeys	Save States	상태 저장	
+Hotkeys	Load From Selected Slot	선택한 슬롯에서 불러오기	
+Hotkeys	Save To Selected Slot	선택한 슬롯에 저장하기	
+Hotkeys	Select Previous Save Slot	이전 저장 슬롯 선택	
+Hotkeys	Select Next Save Slot	다음 저장 슬롯 선택	
+Hotkeys	Save State and Select Next Slot	상태 저장 및 다음 슬롯 선택	
+Hotkeys	Undo Load State	상태 불러오기 취소	
+Hotkeys	Load Game State 1	게임 구역1을 불러오기	
+Hotkeys	Save Game State 1	게임 구역1에 저장하기	
+Hotkeys	Load Game State 2	게임 구역2를 불러오기	
+Hotkeys	Save Game State 2	게임 구역2에 저장하기	
+Hotkeys	Load Game State 3	게임 구역3을 불러오기	
+Hotkeys	Save Game State 3	게임 구역3에 저장하기	
+Hotkeys	Load Game State 4	게임 구역4를 불러오기	
+Hotkeys	Save Game State 4	게임 구역4에 저장하기	
+Hotkeys	Load Game State 5	게임 구역5를 불러오기	
+Hotkeys	Save Game State 5	게임 구역5에 저장하기	
+Hotkeys	Load Game State 6	게임 구역6을 불러오기	
+Hotkeys	Save Game State 6	게임 구역6에 저장하기	
+Hotkeys	Load Game State 7	게임 구역7을 불러오기	
+Hotkeys	Save Game State 7	게임 구역7에 저장하기	
+Hotkeys	Load Game State 8	게임 구역8을 불러오기	
+Hotkeys	Save Game State 8	게임 구역8에 저장하기	
+Hotkeys	Load Game State 9	게임 구역9를 불러오기	
+Hotkeys	Save Game State 9	게임 구역9에 저장하기	
+Hotkeys	Load Game State 10	게임 구역10을 불러오기	
+Hotkeys	Save Game State 10	게임 구역10에 저장하기	
+Hotkeys	Load Global State 1	전역 상태1을 불러오기	
+Hotkeys	Save Global State 1	전역 상태1에 저장하기	
+Hotkeys	Load Global State 2	전역 상태2을 불러오기	
+Hotkeys	Save Global State 2	전역 상태2에 저장하기	
+Hotkeys	Load Global State 3	전역 상태3을 불러오기	
+Hotkeys	Save Global State 3	전역 상태3에 저장하기	
+Hotkeys	Load Global State 4	전역 상태4를 불러오기	
+Hotkeys	Save Global State 4	전역 상태4에 저장하기	
+Hotkeys	Load Global State 5	전역 상태5를 불러오기	
+Hotkeys	Save Global State 5	전역 상태5에 저장하기	
+Hotkeys	Load Global State 6	전역 상태6을 불러오기	
+Hotkeys	Save Global State 6	전역 상태6에 저장하기	
+Hotkeys	Load Global State 7	전역 상태7을 불러오기	
+Hotkeys	Save Global State 7	전역 상태7에 저장하기	
+Hotkeys	Load Global State 8	전역 상태8을 불러오기	
+Hotkeys	Save Global State 8	전역 상태8에 저장하기	
+Hotkeys	Load Global State 9	전역 상태9을 불러오기	
+Hotkeys	Save Global State 9	전역 상태9에 저장하기	
+Hotkeys	Load Global State 10	전역 상태10을 불러오기	
+Hotkeys	Save Global State 10	전역 상태10에 저장하기	
+LogLevel	Error	오류	
+LogLevel	None	없음	
+LogLevel	Performance	성능	
+LogLevel	Warning	경고	
+LogLevel	Information	정보	
+LogLevel	Verbose	상세 정보	
+LogLevel	Developer	개발자	
+LogLevel	Profile	프로필	
+LogLevel	Debug	디버그	
+LogLevel	Trace	추적	
+MemoryCardType	No Memory Card	메모리 카드 없음	
+MemoryCardType	Shared Between All Games	모든 게임 간 공유	
+MemoryCardType	Separate Card Per Game (Serial)	게임당 별도의 카드(일련번호)	
+MemoryCardType	Separate Card Per Game (Title)	게임당 별도의 카드(제목)	
+MemoryCardType	Separate Card Per Game (File Title)	게임당 별도의 카드(파일 제목)	
+MemoryCardType	Non-Persistent Card (Do Not Save)	비영구 카드(저장 안 함)	
+MultitapMode	Disabled	비활성화	
+MultitapMode	Enable on Port 1 Only	포트1에서만 활성화	
+MultitapMode	Enable on Port 2 Only	포트2에서만 활성화	
+MultitapMode	Enable on Ports 1 and 2	포트1/2 활성화	
+NeGcon	D-Pad Up	십자 버튼 ↑	
+NeGcon	D-Pad Right	십자 버튼 →	
+NeGcon	D-Pad Down	십자 버튼 ↓	
+NeGcon	D-Pad Left	십자 버튼 ←	
+NeGcon	Start	시작	
+NeGcon	A Button	A 버튼	
+NeGcon	B Button	B 버튼	
+NeGcon	I Button	I 버튼	
+NeGcon	II Button	II 버튼	
+NeGcon	Left Trigger	왼쪽 트리거	
+NeGcon	Right Trigger	오른쪽 트리거	
+NeGcon	Steering (Twist) Left	스티어링 축(비틀기) 좌측	
+NeGcon	Steering (Twist) Right	스티어링 축(비틀기) 우측	
+NeGcon	Steering Axis Deadzone	스티어링 축 데드 존	
+NeGcon	Sets deadzone for steering axis.	스티어링 축의 데드 존을 설정합니다.	new
+NeGcon	Steering Axis Saturation	스티어링 축 포화도	new
+NeGcon	Sets saturation for steering axis.	스티어링 축의 포화도를 설정합니다.	new
+NeGcon	Steering Axis Linearity	스티어링 축 선형성	new
+NeGcon	Sets linearity for steering axis.	스티어링 축의 선형성을 설정합니다.	new
+NeGcon	Steering Scaling	스티어링 배율	new
+NeGcon	Sets scaling for steering axis.	스티어링 축의 배율을 설정합니다.	new
+NeGcon	I Button Deadzone	I 버튼 데드 존	new
+NeGcon	Sets deadzone for button I.	I 버튼의 데드 존을 설정합니다.	new
+NeGcon	I Button Saturation	I 버튼 포화도	new
+NeGcon	Sets saturation for button I.	I 버튼의 포화도를 설정합니다.	new
+NeGcon	I Button Linearity	I 버튼 선형성	new
+NeGcon	Sets linearity for button I.	I 버튼의 선형성을 설정합니다.	new
+NeGcon	I Scaling	I 배율	new
+NeGcon	Sets scaling for button I.	I 버튼의 배율을 설정합니다.	new
+NeGcon	II Button Deadzone	II 버튼 데드 존	new
+NeGcon	Sets deadzone for button II.	II 버튼의 데드 존을 설정합니다.	new
+NeGcon	II Button Saturation	II 버튼 포화도	new
+NeGcon	Sets saturation for button II.	II 버튼의 포화도를 설정합니다.	new
+NeGcon	II Button Linearity	II 버튼 선형성	new
+NeGcon	Sets linearity for button II.	II 버튼의 선형성을 설정합니다.	new
+NeGcon	II Scaling	II 배율	new
+NeGcon	Sets scaling for button II.	II 버튼의 배율을 설정합니다.	new
+NeGcon	Left Trigger Deadzone	왼쪽 트리거 데드 존	new
+NeGcon	Sets deadzone for left trigger.	왼쪽 트리거의 데드 존을 설정합니다.	new
+NeGcon	Left Trigger Saturation	왼쪽 트리거 포화도	new
+NeGcon	Sets saturation for left trigger.	왼쪽 트리거의 포화도를 설정합니다.	new
+NeGcon	Left Trigger Linearity	왼쪽 트리거 선형성	new
+NeGcon	Sets linearity for left trigger.	왼쪽 트리거의 선형성을 설정합니다.	new
+NeGcon	Left Trigger Scaling	왼쪽 트리거 배율	new
+NeGcon	Sets scaling for left trigger.	왼쪽 트리거의 배율을 설정합니다.	new
+NeGconRumble	D-Pad Up	십자 버튼 ↑	new
+NeGconRumble	D-Pad Right	십자 버튼 →	new
+NeGconRumble	D-Pad Down	십자 버튼 ↓	new
+NeGconRumble	D-Pad Left	십자 버튼 ←	new
+NeGconRumble	Start	시작	new
+NeGconRumble	A Button	A 버튼	new
+NeGconRumble	B Button	B 버튼	new
+NeGconRumble	I Button	I 버튼	new
+NeGconRumble	II Button	II 버튼	new
+NeGconRumble	Left Trigger	왼쪽 트리거	new
+NeGconRumble	Right Trigger	오른쪽 트리거	new
+NeGconRumble	Steering (Twist) Left	스티어링 축(비틀기) 좌측	new
+NeGconRumble	Steering (Twist) Right	스티어링 축(비틀기) 우측	new
+NeGconRumble	Analog Toggle	아날로그 전환	new
+NeGconRumble	Steering Axis Deadzone	스티어링 축 데드 존	new
+NeGconRumble	Sets deadzone size for steering axis.	스티어링 축 데드 존 크기를 설정합니다.	new
+NeGconRumble	Steering Axis Sensitivity	스티어링 축 감도	new
+NeGconRumble	Sets the steering axis scaling factor.	스티어링 축 배율을 설정합니다.	new
+PlayStationMouse	Left Button	←	
+PlayStationMouse	Right Button	→	
+PlayStationMouse	Horizontal Sensitivity	수평 감도	
+PlayStationMouse	Adjusts the correspondance between physical and virtual mouse movement.	실제 마우스 움직임과 가상 마우스 움직임 간의 대응을 조정합니다.	
+PlayStationMouse	Vertical Sensitivity	수직 감도	
+PlaystationMouse	Pointer	포인터	
+PostProcessing	{} [GLSL]	{} [GLSL]	
+PostProcessing	{} [ReShade]	{} [ReShade]	
+PostProcessing	Unknown Error	알 수 없는 오류	
+SaveStateSelectorUI	Saved at {0:%H:%M} on {0:%a} {0:%Y/%m/%d}.	{0:%a} {0:%Y/%m/%d}의 {0:%H:%M}에 저장되었습니다.	
+SaveStateSelectorUI	Load	불러오기	
+SaveStateSelectorUI	Save	저장하기	
+SaveStateSelectorUI	Select Previous	이전 선택	
+SaveStateSelectorUI	Select Next	다음 선택	
+SaveStateSelectorUI	{} ({})	{} ({})	
+SaveStateSelectorUI	No save present in this slot.	이 슬롯에는 저장된 것이 없습니다.	
+SaveStateSelectorUI	Global Slot {}	게임 슬롯 {}	
+SaveStateSelectorUI	Game Slot {}	게임 슬롯 {}	
+SaveStateSelectorUI	No save state found in Global Slot {}.	글로벌 슬롯 {}에 저장 상태를 찾을 수 없습니다.	
+SaveStateSelectorUI	No save state found in Slot {}.	슬롯 {}에 저장 상태를 찾을 수 없습니다.	
+SaveStateSelectorUI	no save yet	저장하지 않음	
+SaveStateSelectorUI	Global Save Slot {0} selected ({1}).	글로벌 저장 슬롯 {0}이(가) 선택되었습니다({1}).	
+SaveStateSelectorUI	Save Slot {0} selected ({1}).	저장 슬롯 {0}이(가) 선택되었습니다({1}).	

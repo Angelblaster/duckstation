@@ -1,0 +1,93 @@
+name: Switch build (Korean)
+
+on:
+  push:
+    paths-ignore:
+      - '**.md'
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  switch:
+    name: duckstation.nro
+    runs-on: ubuntu-24.04
+    container: devkitpro/devkita64:latest
+    timeout-minutes: 150
+    defaults:
+      run:
+        shell: bash
+
+    steps:
+      - name: Install host tools
+        run: |
+          apt-get update
+          DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
+            ca-certificates git meson ninja-build bison flex python3 python3-mako python3-fonttools
+          git config --global --add safe.directory '*'
+
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Validate translation
+        run: |
+          python3 scripts/switch-translation/tsvtool.py check data/resources/translations/ko.tsv --root . \
+            --font data/resources/fonts/NotoSansKR-Regular.otf
+
+      - name: Update devkitPro packages
+        run: |
+          PACMAN="$(command -v dkp-pacman || echo /opt/devkitpro/pacman/bin/pacman)"
+          "$PACMAN" -Syu --noconfirm
+          "$PACMAN" -S --needed --noconfirm switch-dev deko3d switch-cmake switch-pkg-config \
+            switch-zstd switch-libwebp switch-zlib switch-libpng switch-libjpeg-turbo \
+            switch-freetype switch-harfbuzz switch-bzip2 switch-curl
+          "$PACMAN" -Q devkitA64 libnx deko3d switch-cmake switch-freetype switch-curl || true
+
+      - name: Build uam (RSDuck fork, runtime shader compiler library)
+        run: |
+          git clone --depth 1 --branch library-target https://github.com/RSDuck/uam.git /tmp/uam
+          cd /tmp/uam
+          # meson_options.txt is not in the fork (its .gitignore excludes *.txt), recreate it.
+          echo "option('build_as_library', type: 'boolean', value: false)" > meson_options.txt
+          # distutils no longer exists in current Python versions.
+          sed -i '/from distutils.version import StrictVersion/d; /assert StrictVersion(mako.__version__)/d' meson.build
+          # Let meson's compiler sanity check link a proper Switch executable.
+          sed -i "s|'-L/opt/devkitpro/libnx/lib','-lnx'\]|'-L/opt/devkitpro/libnx/lib','-specs=/opt/devkitpro/libnx/switch.specs','-lnx']|" crossfile
+          # Newer GCC versions turn some old C warnings into errors.
+          sed -i "/^c_args/ s|'-fdata-sections'\]|'-fdata-sections','-Wno-error=incompatible-pointer-types','-Wno-error=int-conversion']|" crossfile
+          cat crossfile
+          meson setup build --cross-file=crossfile -Dbuild_as_library=true
+          ninja -C build
+          cp build/libuam.a "$DEVKITPRO/portlibs/switch/lib/"
+          cp source/uam.h "$DEVKITPRO/portlibs/switch/include/"
+
+      - name: Configure
+        run: |
+          "$DEVKITPRO/portlibs/switch/bin/aarch64-none-elf-cmake" -S . -B build -G Ninja \
+            -DCMAKE_BUILD_TYPE=Release \
+            -DBUILD_NOGUI_FRONTEND=ON -DBUILD_QT_FRONTEND=OFF \
+            -DENABLE_OPENGL=OFF -DENABLE_VULKAN=OFF -DENABLE_CUBEB=OFF \
+            -DCMAKE_DISABLE_PRECOMPILE_HEADERS=ON
+
+      - name: Build
+        run: ninja -C build
+
+      - name: Verify NRO
+        run: |
+          python3 scripts/switch-translation/verify_nro.py build/duckstation.nro \
+            --expect resources/translations/ko.tsv=data/resources/translations/ko.tsv \
+            --expect resources/fonts/NotoSansKR-Regular.otf=data/resources/fonts/NotoSansKR-Regular.otf
+
+      - name: Package
+        run: |
+          mkdir -p package/switch/duckstation package/extras
+          cp build/duckstation.nro package/switch/duckstation/
+          cp data/resources/translations/ko.tsv package/extras/
+          cp data/resources/fonts/NotoSansKR-LICENSE.txt package/extras/
+
+      - name: Upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: duckstation-switch-ko-${{ github.sha }}
+          path: package/

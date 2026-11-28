@@ -3,6 +3,7 @@
 
 #include "nogui_host.h"
 #include "nogui_platform.h"
+#include "nogui_translation.h"
 
 #include "scmversion/scmversion.h"
 
@@ -261,6 +262,9 @@ bool NoGUIHost::InitializeConfig(std::string settings_filename)
   EmuFolders::LoadConfig(*s_base_settings_interface.get());
   EmuFolders::EnsureFoldersExist();
 
+  // Load the UI translation and its font before anything gets drawn.
+  NoGUITranslation::Initialize(*s_base_settings_interface);
+
   // We need to create the console window early, otherwise it appears behind the main window.
   if (!Log::IsConsoleOutputEnabled() &&
       s_base_settings_interface->GetBoolValue("Logging", "LogToConsole", Settings::DEFAULT_LOG_TO_CONSOLE))
@@ -347,26 +351,30 @@ void Host::AddFixedInputBindings(SettingsInterface& si)
 
 void Host::OnInputDeviceConnected(const std::string_view& identifier, const std::string_view& device_name)
 {
-  Host::AddKeyedOSDMessage(fmt::format("InputDeviceConnected-{}", identifier),
-                           fmt::format("Input device {0} ({1}) connected.", device_name, identifier), 10.0f);
+  Host::AddKeyedOSDMessage(
+    fmt::format("InputDeviceConnected-{}", identifier),
+    fmt::format(TRANSLATE_FS("NoGUIHost", "Input device {0} ({1}) connected."), device_name, identifier), 10.0f);
 }
 
 void Host::OnInputDeviceDisconnected(const std::string_view& identifier)
 {
   Host::AddKeyedOSDMessage(fmt::format("InputDeviceConnected-{}", identifier),
-                           fmt::format("Input device {} disconnected.", identifier), 10.0f);
+                           fmt::format(TRANSLATE_FS("NoGUIHost", "Input device {} disconnected."), identifier),
+                           10.0f);
 }
 
 s32 Host::Internal::GetTranslatedStringImpl(const std::string_view& context, const std::string_view& msg, char* tbuf,
                                             size_t tbuf_space)
 {
-  if (msg.size() > tbuf_space)
+  const std::string* translated = NoGUITranslation::Lookup(context, msg);
+  const std::string_view str = translated ? std::string_view(*translated) : msg;
+  if (str.size() > tbuf_space)
     return -1;
-  else if (msg.empty())
+  else if (str.empty())
     return 0;
 
-  std::memcpy(tbuf, msg.data(), msg.size());
-  return static_cast<s32>(msg.size());
+  std::memcpy(tbuf, str.data(), str.size());
+  return static_cast<s32>(str.size());
 }
 
 ALWAYS_INLINE std::string NoGUIHost::GetResourcePath(std::string_view filename, bool allow_override)
@@ -659,7 +667,8 @@ void NoGUIHost::CPUThreadEntryPoint()
   }
   else
   {
-    g_nogui_window->ReportError("Error", "Failed to open host display.");
+    g_nogui_window->ReportError(TRANSLATE_SV("System", "Error"),
+                                TRANSLATE_SV("NoGUIHost", "Failed to open host display."));
   }
 
   // finish any events off (e.g. shutdown system with save)
@@ -714,7 +723,8 @@ std::optional<WindowInfo> Host::AcquireRenderWindow(bool recreate_window)
 
   if (!wi.has_value())
   {
-    g_nogui_window->ReportError("Error", "Failed to create render window.");
+    g_nogui_window->ReportError(TRANSLATE_SV("System", "Error"),
+                                TRANSLATE_SV("NoGUIHost", "Failed to create render window."));
     return std::nullopt;
   }
 
@@ -1190,7 +1200,8 @@ bool NoGUIHost::ParseCommandLineParametersAndInitializeConfig(int argc, char* ar
 
   if (autoboot && !autoboot->filename.empty() && !FileSystem::FileExists(autoboot->filename.c_str()))
   {
-    g_nogui_window->ReportError("Error", fmt::format("File '{}' does not exist.", autoboot->filename));
+    g_nogui_window->ReportError(TRANSLATE_SV("System", "Error"),
+                                fmt::format(TRANSLATE_FS("NoGUIHost", "File '{}' does not exist."), autoboot->filename));
     return false;
   }
 
@@ -1215,7 +1226,8 @@ bool NoGUIHost::ParseCommandLineParametersAndInitializeConfig(int argc, char* ar
 
     if (autoboot->save_state.empty() || !FileSystem::FileExists(autoboot->save_state.c_str()))
     {
-      g_nogui_window->ReportError("Error", "The specified save state does not exist.");
+      g_nogui_window->ReportError(TRANSLATE_SV("System", "Error"),
+                                  TRANSLATE_SV("NoGUIHost", "The specified save state does not exist."));
       return false;
     }
   }
@@ -1301,7 +1313,7 @@ void NoGUIHost::AsyncOpProgressCallback::Redraw(bool force)
 void NoGUIHost::AsyncOpProgressCallback::DisplayError(const char* message)
 {
   Log_ErrorPrint(message);
-  Host::ReportErrorAsync("Error", message);
+  Host::ReportErrorAsync(TRANSLATE_SV("System", "Error"), message);
 }
 
 void NoGUIHost::AsyncOpProgressCallback::DisplayWarning(const char* message)
@@ -1322,7 +1334,7 @@ void NoGUIHost::AsyncOpProgressCallback::DisplayDebugMessage(const char* message
 void NoGUIHost::AsyncOpProgressCallback::ModalError(const char* message)
 {
   Log_ErrorPrint(message);
-  Host::ReportErrorAsync("Error", message);
+  Host::ReportErrorAsync(TRANSLATE_SV("System", "Error"), message);
 }
 
 bool NoGUIHost::AsyncOpProgressCallback::ModalConfirmation(const char* message)

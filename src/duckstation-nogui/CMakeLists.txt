@@ -2,6 +2,8 @@ add_executable(duckstation-nogui
   nogui_host.cpp
   nogui_host.h
   nogui_platform.h
+  nogui_translation.cpp
+  nogui_translation.h
 )
 
 target_precompile_headers(duckstation-nogui PRIVATE "pch.h")
@@ -22,7 +24,7 @@ if(NINTENDO_SWITCH)
   nx_generate_nacp (duckstation.nacp
     NAME    "duckstation"
     AUTHOR  "Stenzek, RSDuck (port)"
-    VERSION "pre-release 1"
+    VERSION "pre-release 2 KO"
   )
 
   # Create folder early otherwise the CMake script complains

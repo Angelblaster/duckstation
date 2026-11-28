@@ -1,21 +1,7 @@
 name: Create rolling release
 
+# Upstream desktop CI, disabled in this Switch fork (manual runs only).
 on:
-  pull_request:
-    paths-ignore:
-      - '**.md'
-      - 'appveyor.yml'
-      - 'scripts/*'
-      - '.github/ISSUE_TEMPLATE/*'
-  push:
-    branches:
-      - master
-      - dev
-    paths-ignore:
-      - '**.md'
-      - 'appveyor.yml'
-      - 'scripts/*'
-      - '.github/ISSUE_TEMPLATE/*'
   workflow_dispatch:
 
 jobs:

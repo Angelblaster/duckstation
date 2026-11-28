@@ -1,17 +1,7 @@
 name: GameDB Lint
 
+# Upstream desktop CI, disabled in this Switch fork (manual runs only).
 on:
-  pull_request:
-    paths:
-      - 'data/resources/gamedb.yaml'
-      - 'data/resources/discdb.yaml'
-  push:
-    branches:
-      - master
-      - dev
-    paths:
-      - 'data/resources/gamedb.yaml'
-      - 'data/resources/discdb.yaml'
   workflow_dispatch:
 
 jobs:
